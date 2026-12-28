@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<!-- Only this site's own code can run, and the only outside address it can reach is Claude's. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.anthropic.com; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'">
+<!-- Only this site's own code can run, and the only outside address it can send to is Claude's.
+     Feed photos load from the wine sites that took them. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.anthropic.com; img-src 'self' blob: data: https://vinepair.com https://www.reversewinesnob.com https://wineanorak.com https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com https://cdn.mos.cms.futurecdn.net; base-uri 'none'; form-action 'none'">
 <title>Free Pour</title>
 <meta name="description" content="A personal wine cellar, tasting journal and pairing guide.">
-<meta name="theme-color" media="(prefers-color-scheme:light)" content="#f7f2f2">
-<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#140c0f">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#fbf7f1">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#1a1114">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Free Pour">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">

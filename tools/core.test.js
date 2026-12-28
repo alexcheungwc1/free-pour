@@ -72,3 +72,8 @@ test('search, filters and notes', () => {
   assert.equal(C.search(cellar, { q: 'usa napa' }).length, 1); assert.equal(C.search(cellar, { sort: 'rating' })[0].name, 'Zin'); assert.equal(C.search(cellar, { show: 'stock' }).length, 0);
   assert.equal(C.related(cellar[0], [{ id: '1', title: 'Why Zinfandel ages' }, { id: '2', title: 'Corks' }]).length, 1);
 });
+test('value uses the price paid, then the market estimate; expected taste survives CSV and a scan', () => {
+  assert.equal(C.worth({ price: 30, bottles: [{ qty: 2, price: 10 }, { qty: 1 }] }), 50);
+  assert.equal(C.fromCSV(C.toCSV([{ name: 'A', type: 'Red', taste: 'Plum', bottles: [], tastings: [] }])).wines[0].taste, 'Plum');
+  assert.equal(C.readWines('{"wines":[{"name":"A","taste":"Plum"}]}')[0].taste, 'Plum'); assert.ok(C.SCHEMA.properties.wines.items.required.includes('taste'));
+});

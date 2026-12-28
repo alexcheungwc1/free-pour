@@ -5,11 +5,11 @@ A free, personal wine cellar, tasting journal and pairing guide that runs in a p
 - `index.html`, `style.css`, `app.js`: the app
 - `core.js`: drinking windows, match score, pairing, tasting journeys, grape guide, CSV and backup checks
 - `taste.js`: suggested tasting notes, reading notes you type, and step-up styles
-- `feed.json`: headlines for the Feed tab, refreshed daily by `.github/workflows/feed.yml` running `tools/feed.js`
+- `feed.json`: wines for the Feed tab, refreshed daily by `.github/workflows/feed.yml` running `tools/feed.js`
 - `claude.js`: optional calls to Claude for photo scanning, open questions and finding bottles on the web
 - `sw.js`: keeps the app available without signal
 - `DESIGN.md`: the design rules every screen follows
-- `tools/`: tests (`node --test tools/*.test.js`) and the script that draws the hero (`python tools/art.py`)
+- `tools/`: tests (`node --test tools/*.test.js`) and the script that draws the vineyard pictures (`python tools/art.py`)
 
 ## Put it on your iPhone
 
@@ -18,6 +18,8 @@ A free, personal wine cellar, tasting journal and pairing guide that runs in a p
 3. Use the home screen icon from then on: Safari and the home screen app keep separate data.
 
 ## Scanning
+
+To add a wine, photograph its label. Claude fills in the producer, year, grapes, region, taste, food and drinking window, you check it, and one tap adds it. To move a whole collection in, use Import a CSV.
 
 Claude reads the photos, in one of two ways:
 
@@ -28,9 +30,11 @@ Never put a key in this repository. Wine facts from Claude, and those filled in 
 
 ## The feed
 
-Once a day a GitHub job reads the public feeds of a few wine sites and keeps only each headline, link, date and the grapes, places and types it mentions. Stories open on the site that wrote them. The phone sorts them by your ratings, which never leave it. To add or drop a site, edit `SOURCES` in `tools/feed.js`.
+Once a day a GitHub job checks four wine sites, opens new articles and lists the wines they recommend. It keeps facts only: name, year, price, grape, place, flavors, and the addresses of the article and photo. It never copies the writing or the photos. The phone loads each photo from the site that took it, so those sites see your visit like any other. Tapping a wine opens the article. The phone sorts wines by your ratings and tasting notes, which never leave it.
 
-**Find bottles** asks Claude to search the web. With your own key, web searches are billed on top of the usual cost, and links that were not in the search results are dropped.
+To add a site, add it to `SOURCES`, write its reader in `READ` (both in `tools/feed.js`), and allow its photo address in `index.html`.
+
+**Find bottles like mine** asks Claude to search the web. With your own key, web searches are billed on top of the usual cost, and links that were not in the search results are dropped.
 
 ## Your data
 

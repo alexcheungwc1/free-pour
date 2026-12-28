@@ -46,6 +46,8 @@ export function estimate(w) {
 // ---------- inventory ----------
 export const qty = w => (w.bottles || []).reduce((s, b) => s + (+b.qty || 0), 0);
 export const paid = w => (w.bottles || []).reduce((s, b) => s + (+b.qty || 0) * (+b.price || 0), 0);
+// What the bottles are worth: the price paid when known, otherwise the market estimate.
+export const worth = w => (w.bottles || []).reduce((s, b) => s + (+b.qty || 0) * (+b.price || +w.price || 0), 0);
 export const priceOf = w => (w.bottles || []).find(b => b.price)?.price ?? w.price ?? null;
 export const rating = w => { const r = (w.tastings || []).map(t => t.rating).filter(Boolean); return r.length ? r.reduce((a, b) => a + b, 0) / r.length : null; };
 export function status(w, year = new Date().getFullYear()) {
@@ -87,10 +89,11 @@ export function groups(all, keys) {
 const verdict = a => a >= 4 ? 'You usually love' : a >= 3 ? 'You usually like' : 'You usually dislike';
 // By-the-bottle insights: what your ratings say about this grape, region and type.
 export function insights(w, all) {
-  const others = all.filter(x => x.id !== w.id), out = [];
-  const look = (keys, mine, noun) => { for (const v of mine) { if (!v) continue; const g = groups(others, keys).find(x => low(x.name) === low(v)); out.push(g ? g.n === 1 ? `You rated your one ${v} ${g.avg.toFixed(1)}` : `${verdict(g.avg)} ${v} (${g.avg.toFixed(1)} from ${g.n})` : rating(w) ? `The first ${v}${noun ? ' wine' : ''} you have rated` : `New to you: ${v}${noun}`); } };
+  const others = all.filter(x => x.id !== w.id), out = [], first = [];
+  const look = (keys, mine, noun) => { for (const v of mine) { if (!v) continue; const g = groups(others, keys).find(x => low(x.name) === low(v)); out.push(g ? g.n === 1 ? `You rated your one ${v} ${g.avg.toFixed(1)}` : `${verdict(g.avg)} ${v} (${g.avg.toFixed(1)} from ${g.n})` : ''); if (!g) { out.pop(); first.push(v + noun); } } };
   look(x => split(x.grapes), split(w.grapes).slice(0, 2), ''); look(x => [x.region], [w.region], '');
-  if (!out.length && w.type) look(x => [x.type], [w.type], ' wines');
+  if (!out.length && !first.length && w.type) look(x => [x.type], [w.type], ' wine');
+  if (first.length) out.push(`${rating(w) ? 'Your first' : 'New to you:'} ${first.length > 1 ? `${first.slice(0, -1).join(', ')} and ${first.at(-1)}` : first[0]}`);
   return out;
 }
 
@@ -157,7 +160,7 @@ export function related(w, notes) {
 export function search(all, f, year) {
   const q = low(f.q), has = (v, x) => !v || low(x) === low(v);
   const list = all.filter(w => {
-    const t = low([w.producer, w.name, w.region, w.country, w.grapes, w.vintage, w.type, w.pairings, w.lists, w.notes, ...(w.bottles || []).map(b => b.location)].join(' '));
+    const t = low([w.producer, w.name, w.region, w.country, w.grapes, w.vintage, w.type, w.pairings, w.lists, w.taste, w.notes, ...(w.bottles || []).map(b => b.location)].join(' '));
     if (q && !q.split(/\s+/).every(x => t.includes(x))) return false;
     if (!has(f.type, w.type) || !has(f.country, w.country)) return false;
     if (f.location && !(w.bottles || []).some(b => low(b.location) === low(f.location))) return false;
@@ -183,11 +186,11 @@ export function parseCSV(t) {
   }
   rows.at(-1).push(c.replace(/\r$/, '')); return rows.filter(r => r.some(x => x.trim()));
 }
-const COLS = ['Winery', 'Wine name', 'Vintage', 'Wine type', 'Country', 'Region', 'Grapes', 'ABV', 'Quantity', 'Price paid', 'Location', 'Purchase date', 'Your rating', 'Your review', 'Tasting date', 'Drink from', 'Drink by', 'Body', 'Tannin', 'Acidity', 'Sweetness', 'Market price', 'Food pairings', 'Lists', 'Notes', 'Wishlist', 'Favorite'];
+const COLS = ['Winery', 'Wine name', 'Vintage', 'Wine type', 'Country', 'Region', 'Grapes', 'ABV', 'Quantity', 'Price paid', 'Location', 'Purchase date', 'Your rating', 'Your review', 'Tasting date', 'Drink from', 'Drink by', 'Body', 'Tannin', 'Acidity', 'Sweetness', 'Market price', 'Food pairings', 'Lists', 'Notes', 'Wishlist', 'Favorite', 'Tastes like'];
 // One row per lot of bottles. The latest tasting goes on the wine's first row; a backup file keeps them all.
 export function toCSV(wines) {
   const cell = v => { let s = String(v ?? ''); if (/^[=+\-@\t]/.test(s)) s = "'" + s; return /[",\n\r;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
-  const rows = wines.flatMap(w => (w.bottles?.length ? w.bottles : [{}]).map((b, i) => { const t = i ? {} : (w.tastings || [])[0] || {}; return [w.producer, w.name, w.vintage, w.type, w.country, w.region, w.grapes, w.abv, b.qty ?? 0, b.price, b.location, b.date, t.rating, [(t.tags || []).join(', '), t.notes].filter(Boolean).join('. '), t.date, w.from, w.to, w.body, w.tannin, w.acid, w.sweet, w.price, w.pairings, w.lists, w.notes, w.wish ? 'yes' : '', w.fav ? 'yes' : '']; }));
+  const rows = wines.flatMap(w => (w.bottles?.length ? w.bottles : [{}]).map((b, i) => { const t = i ? {} : (w.tastings || [])[0] || {}; return [w.producer, w.name, w.vintage, w.type, w.country, w.region, w.grapes, w.abv, b.qty ?? 0, b.price, b.location, b.date, t.rating, [(t.tags || []).join(', '), t.notes].filter(Boolean).join('. '), t.date, w.from, w.to, w.body, w.tannin, w.acid, w.sweet, w.price, w.pairings, w.lists, w.notes, w.wish ? 'yes' : '', w.fav ? 'yes' : '', w.taste]; }));
   return '\uFEFF' + [COLS, ...rows].map(r => r.map(cell).join(',')).join('\r\n');
 }
 const isoDate = s => /^\d{4}-\d\d-\d\d/.test(s) ? s.slice(0, 10) : '';
@@ -195,13 +198,13 @@ export const keyOf = w => [low(w.producer), low(w.name), w.vintage || ''].join('
 export function fromCSV(text, have = []) {
   const [head, ...rows] = parseCSV(text); if (!head) return { error: 'That file is empty.' };
   const h = head.map(low), col = (...n) => { const i = n.map(x => h.indexOf(x)).find(i => i >= 0); return i ?? -1; };
-  const C = { producer: col('winery', 'producer'), name: col('wine name', 'wine', 'name'), vintage: col('vintage', 'year'), type: col('wine type', 'type'), country: col('country'), region: col('region'), grapes: col('grapes', 'grape', 'varietal'), abv: col('abv'), qty: col('quantity', 'user cellar count', 'bottles', 'qty'), paid: col('price paid', 'wine price', 'price'), location: col('location'), bought: col('purchase date'), rating: col('your rating', 'my rating', 'rating'), review: col('your review', 'personal note'), tasted: col('tasting date', 'scan date'), from: col('drink from'), to: col('drink by', 'drink to'), window: col('drinking window'), body: col('body'), tannin: col('tannin'), acid: col('acidity'), sweet: col('sweetness'), price: col('market price'), pairings: col('food pairings', 'pairings'), lists: col('lists'), notes: col('notes'), wish: col('wishlist'), fav: col('favorite') };
+  const C = { producer: col('winery', 'producer'), name: col('wine name', 'wine', 'name'), vintage: col('vintage', 'year'), type: col('wine type', 'type'), country: col('country'), region: col('region'), grapes: col('grapes', 'grape', 'varietal'), abv: col('abv'), qty: col('quantity', 'user cellar count', 'bottles', 'qty'), paid: col('price paid', 'wine price', 'price'), location: col('location'), bought: col('purchase date'), rating: col('your rating', 'my rating', 'rating'), review: col('your review', 'personal note'), tasted: col('tasting date', 'scan date'), from: col('drink from'), to: col('drink by', 'drink to'), window: col('drinking window'), body: col('body'), tannin: col('tannin'), acid: col('acidity'), sweet: col('sweetness'), price: col('market price'), pairings: col('food pairings', 'pairings'), lists: col('lists'), notes: col('notes'), wish: col('wishlist'), fav: col('favorite'), taste: col('tastes like') };
   if (C.name < 0) return { error: 'No “Wine name” column found in that file.' };
   const old = new Set(have.map(keyOf)), made = new Map(); let skipped = 0;
   for (const r of rows) {
     const g = k => C[k] < 0 ? '' : String(r[C[k]] ?? '').trim().replace(/^'(?=[=+\-@])/, ''), five = k => { const v = num(g(k)); return v >= 1 && v <= 5 ? v : null; };
     if (!g('name') && !g('producer')) continue;
-    const win = g('window').match(/\b(19|20)\d\d\b/g) || [], w = { id: uid(), added: Date.now(), producer: g('producer'), name: g('name'), vintage: num(g('vintage')) || null, type: TYPES.find(t => low(g('type')).includes(low(t))) || 'Red', country: g('country'), region: g('region'), grapes: g('grapes'), abv: num(g('abv')), from: num(g('from')) ?? num(win[0]), to: num(g('to')) ?? num(win[1]), body: five('body'), tannin: five('tannin'), acid: five('acid'), sweet: five('sweet'), price: num(g('price')), pairings: g('pairings'), lists: g('lists'), notes: g('notes'), wish: /^(yes|true|1)$/i.test(g('wish')), fav: /^(yes|true|1)$/i.test(g('fav')), bottles: [], tastings: [] };
+    const win = g('window').match(/\b(19|20)\d\d\b/g) || [], w = { id: uid(), added: Date.now(), producer: g('producer'), name: g('name'), vintage: num(g('vintage')) || null, type: TYPES.find(t => low(g('type')).includes(low(t))) || 'Red', country: g('country'), region: g('region'), grapes: g('grapes'), abv: num(g('abv')), from: num(g('from')) ?? num(win[0]), to: num(g('to')) ?? num(win[1]), body: five('body'), tannin: five('tannin'), acid: five('acid'), sweet: five('sweet'), price: num(g('price')), pairings: g('pairings'), lists: g('lists'), notes: g('notes'), taste: g('taste'), wish: /^(yes|true|1)$/i.test(g('wish')), fav: /^(yes|true|1)$/i.test(g('fav')), bottles: [], tastings: [] };
     const k = keyOf(w); if (old.has(k)) { skipped++; continue; }
     const x = made.get(k) || w; made.set(k, x);
     const n = Math.floor(num(g('qty')) || 0); if (n > 0) x.bottles.push({ qty: n, price: num(g('paid')), location: g('location'), date: isoDate(g('bought')) });
@@ -212,8 +215,9 @@ export function fromCSV(text, have = []) {
 
 // ---------- feed: which wines a headline is about, and how it fits your taste ----------
 const words = l => new RegExp(`\\b(?:${l})\\b`);
-const MORE_GRAPES = { 'Cabernet Franc': 'cabernet franc|cab franc', Barbera: 'barbera', Viognier: 'viognier', Moscato: 'moscato|muscat', Albariño: 'albarino', Aglianico: 'aglianico', Carmenère: 'carmenere', Mourvèdre: 'mourvedre|monastrell', Semillon: 'semillon', Assyrtiko: 'assyrtiko', 'Petite Sirah': 'petite sirah' };
-const GRAPE_RE = [...GRAPES.map(g => [g.name, words([g.name, g.aka].filter(Boolean).map(low).join('|')), g.type]), ...Object.entries(MORE_GRAPES).map(([n, l]) => [n, words(l), null])];
+const WHITES = ['Viognier', 'Albariño', 'Semillon', 'Assyrtiko', 'Verdicchio', 'Picpoul', 'Torrontés'];
+const MORE_GRAPES = { Dolcetto: 'dolcetto', Verdicchio: 'verdicchio', Picpoul: 'picpoul', 'Torrontés': 'torrontes', 'Cabernet Franc': 'cabernet franc|cab franc', Barbera: 'barbera', Viognier: 'viognier', Moscato: 'moscato|muscat', Albariño: 'albarino', Aglianico: 'aglianico', Carmenère: 'carmenere', Mourvèdre: 'mourvedre|monastrell', Semillon: 'semillon', Assyrtiko: 'assyrtiko', 'Petite Sirah': 'petite sirah' };
+const GRAPE_RE = [...GRAPES.map(g => [g.name, words([g.name, g.aka].filter(Boolean).map(low).join('|')), g.type]), ...Object.entries(MORE_GRAPES).map(([n, l]) => [n, words(l), n === 'Moscato' ? null : WHITES.includes(n) ? 'White' : 'Red'])];
 const PLACE_RE = Object.entries({
   Bordeaux: 'bordeaux|saint-emilion|st-emilion|pomerol|pauillac|margaux|medoc|saint-julien|sauternes', Burgundy: 'burgundy|bourgogne|chablis|cote de nuits|cote de beaune', Beaujolais: 'beaujolais|morgon|fleurie', Champagne: 'champagnes?', Rhône: 'rhone|chateauneuf-du-pape|hermitage|cote-rotie|gigondas', Loire: 'loire|sancerre|vouvray|chinon|muscadet', Alsace: 'alsace', Provence: 'provence|bandol', Languedoc: 'languedoc|roussillon',
   Piedmont: 'piedmont|piemonte|barolo|barbaresco|langhe|asti', Tuscany: 'tuscany|tuscan|toscana|chianti|brunello|montalcino|bolgheri', Veneto: 'veneto|valpolicella|amarone|soave|prosecco', Sicily: 'sicily|sicilian|(?<!vega )sicilia|etna', Campania: 'campania|taurasi',
@@ -234,25 +238,27 @@ export const webLink = u => { try { const x = new URL(String(u)); return x.proto
 export const siteOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const list = v => Array.isArray(v) ? v.filter(x => typeof x === 'string') : [];
 // Keeps only well-formed entries, so a damaged file or backup cannot break the page.
-export const readFeed = l => (Array.isArray(l) ? l : []).filter(x => x && typeof x.title === 'string' && x.title && webLink(x.url) && /^\d{4}-\d\d-\d\d$/.test(x.date)).map(x => ({ title: x.title.slice(0, 200), url: webLink(x.url), source: String(x.source || siteOf(x.url)).slice(0, 60), date: x.date, pick: !!x.pick, grapes: list(x.grapes), places: list(x.places), types: list(x.types) }));
+export const sameRead = (a, b) => a.url === b.url && a.title === b.title;
+export const readFeed = l => (Array.isArray(l) ? l : []).filter(x => x && typeof x.title === 'string' && x.title && webLink(x.url) && /^\d{4}-\d\d-\d\d$/.test(x.date)).map(x => ({ title: x.title.slice(0, 200), url: webLink(x.url), source: String(x.source || siteOf(x.url)).slice(0, 60), date: x.date, pick: !!x.pick, grapes: list(x.grapes), places: list(x.places), types: list(x.types), ...webLink(x.img) && { img: webLink(x.img), vintage: num(x.vintage), price: num(x.price), notes: list(x.notes) } }));
 // Orders headlines by your ratings, then bottle recommendations, then how new they are, mixing the sources.
-export function rankFeed(items, all, now = Date.now()) {
+export function rankFeed(items, all, now = Date.now(), flavors = []) {
   const by = new Map(), add = (kind, gs) => { for (const g of gs) by.set(kind + g.name, g); };
-  add('g', groups(all, w => tagsOf(w.grapes).grapes)); add('p', groups(all, w => tagsOf([w.region, w.country, w.name].join(' ')).places)); add('t', groups(all, w => [w.type]));
+  add('g', groups(all, w => tagsOf(w.grapes).grapes)); add('p', groups(all, w => tagsOf([w.region, w.country, w.name].join(' ')).places)); add('t', groups(all, w => [w.type])); add('n', flavors);
   const left = items.map(x => {
     const about = [...x.grapes.map(n => ['g', n]), ...x.places.map(n => ['p', n])], known = about.map(([k, n]) => by.get(k + n)).filter(Boolean), type = x.types.map(n => by.get('t' + n)).filter(Boolean);
     const use = known.length ? known : type, taste = use.length ? use.reduce((s, g) => s + g.avg - 3, 0) / use.length / 2 * (known.length ? 1 : .5) : 0;
+    const tasted = (x.notes || []).map(n => by.get('n' + n)).filter(Boolean).sort((a, b) => b.avg - a.avg);
     const top = [...use].sort((a, b) => Math.abs(b.avg - 3) - Math.abs(a.avg - 3))[0], age = Math.max(0, (now - Date.parse(x.date)) / 864e5);
-    const why = top ? top.n === 1 ? `You rated ${top.name} ${top.avg.toFixed(1)}` : `${verdict(top.avg)} ${top.name}` : by.size && about.length ? `New to you: ${about[0][1]}` : '';
-    return { x, why, score: taste + (x.pick ? .35 : 0) + .5 * Math.max(0, 1 - age / 30) };
+    const why = top ? top.n === 1 ? `You rated ${top.name} ${top.avg.toFixed(1)}` : `${verdict(top.avg)} ${top.name}` : tasted[0]?.avg >= 3.5 ? `You like ${tasted[0].name.toLowerCase()}` : by.size && about.length ? `New to you: ${about[0][1]}` : '';
+    return { x, why, low: use.length > 0 && top.avg < 2.5, score: taste + (tasted.length ? tasted.reduce((s, g) => s + g.avg - 3, 0) / tasted.length * .15 : 0) + (x.pick ? .35 : 0) + .5 * Math.max(0, 1 - age / 30) };
   });
   const out = [], seen = {};
-  while (left.length) { let b = 0; const v = i => left[i].score - .12 * (seen[left[i].x.source] || 0); for (let i = 1; i < left.length; i++) if (v(i) > v(b)) b = i; const [r] = left.splice(b, 1); seen[r.x.source] = (seen[r.x.source] || 0) + 1; out.push(r); }
+  while (left.length) { let b = 0; const v = i => left[i].score - .12 * (seen[left[i].x.source] || 0) - .2 * (seen[left[i].x.url] || 0); for (let i = 1; i < left.length; i++) if (v(i) > v(b)) b = i; const [r] = left.splice(b, 1); for (const k of [r.x.source, r.x.url]) seen[k] = (seen[k] || 0) + 1; out.push(r); }
   return out;
 }
 
 // ---------- what Claude sends back ----------
-const FIELDS = { producer: 's', name: 's', vintage: 'n', type: 's', country: 's', region: 's', grapes: 's', abv: 'n', from: 'n', to: 'n', body: 'n', tannin: 'n', acid: 'n', sweet: 'n', price: 'n', pairings: 's', notes: 's', why: 's', listed: 's' };
+const FIELDS = { producer: 's', name: 's', vintage: 'n', type: 's', country: 's', region: 's', grapes: 's', abv: 'n', from: 'n', to: 'n', body: 'n', tannin: 'n', acid: 'n', sweet: 'n', price: 'n', pairings: 's', taste: 's', notes: 's', why: 's', listed: 's' };
 export const SCHEMA = { type: 'object', additionalProperties: false, required: ['wines'], properties: { wines: { type: 'array', items: { type: 'object', additionalProperties: false, required: Object.keys(FIELDS), properties: Object.fromEntries(Object.entries(FIELDS).map(([k, t]) => [k, k === 'type' ? { type: 'string', enum: TYPES } : { type: t === 's' ? 'string' : 'number' }])) } } } };
 // Accepts JSON with or without text around it. Zero and blank mean unknown. Anything out of range is dropped.
 export function readWines(text) {
@@ -269,5 +275,5 @@ export function readWines(text) {
 
 export function validBackup(d) {
   const str = x => x == null || typeof x === 'string', n = x => x == null || typeof x === 'number' && isFinite(x), arr = Array.isArray;
-  return !!(d && d.app === 'free-pour' && arr(d.wines) && arr(d.notes) && (d.saved_reads == null || arr(d.saved_reads)) && d.wines.every(w => w && typeof w.id === 'string' && /^[\w-]+$/.test(w.id) && TYPES.includes(w.type) && ['producer', 'name', 'country', 'region', 'grapes', 'pairings', 'lists', 'notes'].every(k => str(w[k])) && ['vintage', 'from', 'to', 'body', 'tannin', 'acid', 'sweet', 'price', 'abv'].every(k => n(w[k])) && arr(w.bottles) && w.bottles.every(b => b && n(b.qty) && n(b.price) && str(b.location) && str(b.date)) && arr(w.tastings) && w.tastings.every(t => t && n(t.rating) && str(t.notes) && str(t.date) && (t.tags == null || arr(t.tags) && t.tags.every(x => typeof x === 'string')))) && d.notes.every(x => x && typeof x.id === 'string' && /^[\w-]+$/.test(x.id) && typeof x.title === 'string' && str(x.body)));
+  return !!(d && d.app === 'free-pour' && arr(d.wines) && arr(d.notes) && (d.saved_reads == null || arr(d.saved_reads)) && d.wines.every(w => w && typeof w.id === 'string' && /^[\w-]+$/.test(w.id) && TYPES.includes(w.type) && ['producer', 'name', 'country', 'region', 'grapes', 'pairings', 'lists', 'taste', 'notes'].every(k => str(w[k])) && ['vintage', 'from', 'to', 'body', 'tannin', 'acid', 'sweet', 'price', 'abv'].every(k => n(w[k])) && arr(w.bottles) && w.bottles.every(b => b && n(b.qty) && n(b.price) && str(b.location) && str(b.date)) && arr(w.tastings) && w.tastings.every(t => t && n(t.rating) && str(t.notes) && str(t.date) && (t.tags == null || arr(t.tags) && t.tags.every(x => typeof x === 'string')))) && d.notes.every(x => x && typeof x.id === 'string' && /^[\w-]+$/.test(x.id) && typeof x.title === 'string' && str(x.body)));
 }

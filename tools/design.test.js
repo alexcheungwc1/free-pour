@@ -23,15 +23,25 @@ test('every type size is set with its own line height', () => {
 test('type sizes and corners come from tokens, with three weights', () => {
   for (const [, v] of decls('font-size')) assert.ok(/^var\(--t-/.test(v) || ['106.25%', '11px'].includes(v), v);
   for (const [, v] of decls('border-radius')) assert.ok(/^(var\(--r-[\w]+\)|0|\s)+$/.test(v), v);
-  for (const [, v] of decls('font-weight')) assert.ok(['400', '600', '700'].includes(v), v);
+  for (const [, v] of decls('font-weight')) assert.ok(['400', '500', '600'].includes(v), v);
 });
+test('motion uses one curve and never bounces', () => { const l = css.match(/cubic-bezier\([^)]*\)/g); assert.equal(new Set(l).size, 1); const [, y1, , y2] = l[0].match(/[\d.]+/g).map(Number); assert.ok(y1 <= 1 && y2 <= 1); });
+test('every tab has a full-bleed scene, an icon that moves, and a picture that exists', () => {
+  for (const t of ['cellar', 'scan', 'taste', 'pair', 'feed']) { assert.match(css, new RegExp(`\\.on\\[data-v=${t}\\][^{]*\\{[^}]*animation`), t); if (t !== 'cellar') assert.ok(css.includes(`hero-${t}.jpg`), t); }
+  for (const [, f] of css.matchAll(/url\(([\w-]+\.jpg)\)/g)) { assert.ok(readFileSync(new URL('../' + f, import.meta.url)).length < 2e5, f); assert.ok(read('sw.js').includes(`'${f}'`), f); }
+});
+test('glass falls back to solid for reduced transparency and more contrast', () => { for (const q of ['prefers-reduced-transparency:reduce', 'prefers-contrast:more']) assert.match(css, new RegExp(`${q}\\)\\{:root\\{[^}]*--g2:var\\(--card\\)[^}]*--glow:0`)); });
+test('the cellar palette is used as given', () => { for (const v of ['--accent:#650320', '--on-accent:#fff7df', '--gold:#e6ac08', '--bg:#fbf7f1', '--card:#ffffff', '--txt:#302127', '--dim:#715f63', '--good:#285940', '--warn:#845400']) assert.ok(css.includes(v), v); });
+test('wines are only added by scanning', () => assert.ok(!/data-a="form"|'form'|Add a wine/.test(app)));
 test('no styling hides in the app code', () => assert.ok(!/style="/.test(app)));
 test('text contrast is at least 4.5:1 in light and dark', () => {
   const [light, dark] = [...css.matchAll(/:root\{([^}]*--bg[^}]*)\}/g)].map(m => Object.fromEntries([...m[1].matchAll(/--([\w-]+):(#\w{6,8})/g)].map(x => [x[1], x[2]])));
   const rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), hex = a => '#' + a.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
   // Floating glass can pass over anything, so check it over pure black and pure white.
   for (const t of [light, dark]) for (const g of ['g2', 'g3']) for (const [n, back] of [['black', 0], ['white', 255]]) { const a = parseInt(t[g].slice(7), 16) / 255; t[`${g} over ${n}`] = hex(rgb(t[g]).map(v => v * a + back * (1 - a))); }
-  const glass = ['g2 over black', 'g2 over white', 'g3 over black', 'g3 over white'];
+  // The ambient light sits behind the page. Blurred and brightened, the darkest scene stays above 60 and the lightest can reach white.
+  const glows = [...css.matchAll(/--glow:(\.\d+)/g)].map(m => +m[1]); [light, dark].forEach((t, i) => { for (const [n, back] of [['black', 60], ['white', 255]]) if (i === 0 ? n === 'black' : n === 'white') t['page in light'] = hex(rgb(t.bg).map(v => v * (1 - glows[i]) + back * glows[i])); });
+  const glass = ['page in light', 'g2 over black', 'g2 over white', 'g3 over black', 'g3 over white'];
   const L = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) / 255).map(v => v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4).reduce((s, v, i) => s + v * [.2126, .7152, .0722][i], 0);
   for (const [n, t] of [['light', light], ['dark', dark]]) for (const [f, bs] of [['txt', ['bg', 'card', 'fill', ...glass]], ['dim', ['bg', 'card', 'fill', ...glass]], ['accent', ['bg', 'card', 'fill', ...glass]], ['warn', ['card', ...glass]], ['bad', ['card', 'fill', 'bg']], ['good', ['bg', 'card', ...glass]], ['on-accent', ['go']], ['on-inv', ['inv']]]) for (const b of bs) {
     const [x, y] = [L(t[f]), L(t[b])].sort((p, q) => q - p), r = (x + .05) / (y + .05); assert.ok(r >= 4.5, `${n} ${f} on ${b}: ${r.toFixed(2)}`);

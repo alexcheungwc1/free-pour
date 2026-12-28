@@ -1,38 +1,201 @@
 {
- "updated": "2026-12-28T03:08:03.232Z",
+ "updated": "2026-12-28T03:21:55.732Z",
+ "read": [
+  "https://vinepair.com/articles/igp-mediterranee/",
+  "https://vinepair.com/articles/wa-somms-underrated-champagne-2026/",
+  "https://vinepair.com/articles/wa-wine-pros-best-cheap-champagne-2026/",
+  "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+  "https://vinepair.com/buy-this-booze/best-champagnes-for-gifting-2026/",
+  "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+  "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
+  "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
+  "https://wineanorak.com/2026/12/18/highlights-champagne-palmer-grands-terroirs-2018/",
+  "https://wineanorak.com/2026/12/19/bonnigal-bodet-a-relatively-new-loire-domaine-making-some-impressive-chenin-and-cot/",
+  "https://wineanorak.com/2026/12/19/highlights-chateau-smith-haut-lafitte-graves-blanc-2009-bordeaux/",
+  "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+  "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
+  "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+  "https://wineanorak.com/2026/12/23/highlights-chateau-tahbilk-claret-1986-victoria-australia/",
+  "https://wineanorak.com/2026/12/24/hogan-wines-a-lovely-range-from-a-superb-south-african-producer/",
+  "https://wineanorak.com/2026/12/27/bodega-colome-a-leading-producer-from-the-remarkable-high-altitude-salta-region-in-argentina/",
+  "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/",
+  "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+  "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+  "https://www.decanter.com/wine/central-spain/todays-fires-are-different-says-daniel-landi-of-comando-g/",
+  "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/",
+  "https://www.decanter.com/wine/champagne/panel-tasting-results-rewarding-2018-and-2019-vintage-champagnes/",
+  "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/",
+  "https://www.decanter.com/wine/mendoza/andrew-jefford-i-urge-you-to-explore-ucos-most-ambitious-wines/",
+  "https://www.decanter.com/wine/new-zealand/new-zealand-pinot-noir-report-2026/",
+  "https://www.decanter.com/wine/pinot-meunier/international-pinot-meunier-day/",
+  "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+  "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
+  "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
+  "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
+  "https://www.decanter.com/wine/veneto/this-small-italian-region-is-using-a-native-grape-to-make-thrillingly-original-sparkling-wines/",
+  "https://www.reversewinesnob.com/avignonesi-poggetto-di-sopra-nobile-di-montepulciano/",
+  "https://www.reversewinesnob.com/piper-sonoma-brut-review/",
+  "https://www.reversewinesnob.com/stoller-willamette-valley-pinot-noir/",
+  "https://www.reversewinesnob.com/trader-joes-the-originals-cab-sauv/"
+ ],
  "items": [
   {
-   "title": "Bodega Colomé, a leading producer from the remarkable high-altitude Salta region in Argentina",
+   "title": "Amalaya Malbec",
+   "vintage": 2024,
    "url": "https://wineanorak.com/2026/12/27/bodega-colome-a-leading-producer-from-the-remarkable-high-altitude-salta-region-in-argentina/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/colome5-1024x577.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-27",
-   "pick": false,
-   "grapes": [],
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Malbec"
+   ],
    "places": [
     "Argentina"
    ],
-   "types": []
-  },
-  {
-   "title": "Piper Sonoma Brut Review",
-   "url": "https://www.reversewinesnob.com/piper-sonoma-brut-review/",
-   "source": "Reverse Wine Snob",
-   "date": "2026-12-27",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Sonoma",
-    "California"
-   ],
    "types": [
-    "Sparkling"
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Raspberry",
+    "Flowers",
+    "Crisp"
    ]
   },
   {
-   "title": "Stoller Willamette Valley Pinot Noir – A Smooth Operator",
-   "url": "https://www.reversewinesnob.com/stoller-willamette-valley-pinot-noir/",
+   "title": "Amalaya Torrontés Riesling",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/27/bodega-colome-a-leading-producer-from-the-remarkable-high-altitude-salta-region-in-argentina/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/colome6-1024x577.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-27",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Riesling",
+    "Torrontés"
+   ],
+   "places": [
+    "Argentina"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Flowers",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Colomé Altura Máxima Malbec",
+   "vintage": 2019,
+   "url": "https://wineanorak.com/2026/12/27/bodega-colome-a-leading-producer-from-the-remarkable-high-altitude-salta-region-in-argentina/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/colome1-1024x577.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-27",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Malbec"
+   ],
+   "places": [
+    "Argentina"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Vanilla",
+    "Flowers",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Colomé El Arenal Malbec",
+   "vintage": 2023,
+   "url": "https://wineanorak.com/2026/12/27/bodega-colome-a-leading-producer-from-the-remarkable-high-altitude-salta-region-in-argentina/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/colome2-1024x577.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-27",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Malbec"
+   ],
+   "places": [
+    "Argentina"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Vanilla",
+    "Mineral",
+    "Flowers",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Colomé Estate Malbec",
+   "vintage": 2023,
+   "url": "https://wineanorak.com/2026/12/27/bodega-colome-a-leading-producer-from-the-remarkable-high-altitude-salta-region-in-argentina/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/colome3-1024x577.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-27",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Malbec"
+   ],
+   "places": [
+    "Argentina"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackberry",
+    "Raspberry",
+    "Black pepper",
+    "Vanilla"
+   ]
+  },
+  {
+   "title": "Piper Sonoma Brut",
+   "vintage": null,
+   "url": "https://www.reversewinesnob.com/piper-sonoma-brut-review/",
+   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/piper-sonoma-brut.jpg",
    "source": "Reverse Wine Snob",
    "date": "2026-12-27",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Sonoma"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Mushroom",
+    "Lemon",
+    "Green apple",
+    "Flowers",
+    "Brioche"
+   ]
+  },
+  {
+   "title": "Stoller Willamette Valley Pinot Noir",
+   "vintage": 2025,
+   "url": "https://www.reversewinesnob.com/stoller-willamette-valley-pinot-noir/",
+   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/stoller-family-estate-willamette-valley-pinot-noir-2025.jpg",
+   "source": "Reverse Wine Snob",
+   "date": "2026-12-27",
+   "price": null,
    "pick": true,
    "grapes": [
     "Pinot Noir"
@@ -42,93 +205,390 @@
    ],
    "types": [
     "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Raspberry",
+    "Black pepper",
+    "Vanilla",
+    "Earth"
    ]
   },
   {
-   "title": "Can whites and rosés shine in Rhône's 2025 heatwave year?",
+   "title": "Château de Beaucastel Roussanne Vieilles Vignes",
+   "vintage": 2025,
    "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/2023-67bc844a647fd-691e0115d13ca-6b09798450e1f.jpeg",
    "source": "Decanter",
    "date": "2026-12-26",
-   "pick": false,
+   "price": null,
+   "pick": true,
    "grapes": [],
    "places": [
     "Rhône",
     "France"
    ],
    "types": [
-    "White",
-    "Rosé"
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Lime",
+    "Apricot",
+    "Full-bodied",
+    "Rich"
    ]
   },
   {
-   "title": "We Asked 11 Sommeliers: What’s the Best Under-$70 Champagne? (2026)",
-   "url": "https://vinepair.com/articles/wa-wine-pros-best-cheap-champagne-2026/",
-   "source": "VinePair",
-   "date": "2026-12-24",
+   "title": "Clos des Papes",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/clos-des-papes-blanc-6741f27648a55-691dfc4c5bffd-6b0958bf24f82.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
-    "Champagne"
+    "Rhône",
+    "France"
    ],
    "types": [
-    "Sparkling"
+    "White"
+   ],
+   "notes": [
+    "Pear",
+    "Almond",
+    "Full-bodied",
+    "Rich"
    ]
   },
   {
-   "title": "Hogan Wines, a lovely range from a superb South African producer",
+   "title": "Clos du Mont-Olivet",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/clos-du-mont-olivet-chteauneuf-du-pape-blanc-63872e192eae8-6b0958f12152d.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Grapefruit",
+    "Smooth",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Domaine de Beaurenard Boisrenard Blanc",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/dom-de-beaurenard-boisrenard-blanc-6741eacdcab9c-691dfc21bbc6f-6b0958d78a070.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Firm tannin"
+   ]
+  },
+  {
+   "title": "Domaine Elodie Jaume Cabrières",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/elodie-jaume-cabrieres-blanc-6b0976967acf2.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Full-bodied"
+   ]
+  },
+  {
+   "title": "Domaine Jean-Louis Chave",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/domaine-jl-chave-hermitage-blanc-63879d4d7e878-6749cb4e829d8-691dfb3515df5-6b0978f25a277.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Mineral"
+   ]
+  },
+  {
+   "title": "Domaine Laurent Fayolle Les Diognières",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/domaine-laurent-fayolle-les-diognieres-692078df2298a-6b09775b8281f.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Smooth",
+    "Long finish"
+   ]
+  },
+  {
+   "title": "M Chapoutier De l'Orée",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/m-chapoutier-de-l-oree-nm-aoc-6b09568003273.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Full-bodied",
+    "Rich"
+   ]
+  },
+  {
+   "title": "M Chapoutier Le Méal",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/m-chapoutier-le-meal-blanc-nm-aop-6b095664d03ea.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Full-bodied",
+    "Long finish"
+   ]
+  },
+  {
+   "title": "Mouton Père et Fils Corbery",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/mouton-pere-et-fils-corbery-691f427d7247f-6b0973cb1981c.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-26",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Peach"
+   ]
+  },
+  {
+   "title": "Hogan Divergent",
+   "vintage": 2023,
    "url": "https://wineanorak.com/2026/12/24/hogan-wines-a-lovely-range-from-a-superb-south-african-producer/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292903.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-24",
-   "pick": false,
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "South Africa"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Raspberry",
+    "Mineral",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Hogan Mirror for the Sun Cabernet Franc",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/24/hogan-wines-a-lovely-range-from-a-superb-south-african-producer/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292902.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-24",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Franc"
+   ],
+   "places": [
+    "South Africa"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Raspberry",
+    "Flowers",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Hogan Wines Chenin Blanc",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/24/hogan-wines-a-lovely-range-from-a-superb-south-african-producer/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292900.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-24",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chenin Blanc"
+   ],
+   "places": [
+    "South Africa"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Pear",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Hogan Wines The Lift",
+   "vintage": null,
+   "url": "https://wineanorak.com/2026/12/24/hogan-wines-a-lovely-range-from-a-superb-south-african-producer/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292901.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-24",
+   "price": null,
+   "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
-   "types": []
+   "types": [],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Pear",
+    "Mineral",
+    "Crisp"
+   ]
   },
   {
-   "title": "Wines to Make 2027 Accidentally Memorable",
-   "url": "https://www.grapecollective.com/wines-to-make-2027-accidentally-memorable/",
-   "source": "Grape Collective",
-   "date": "2026-12-24",
+   "title": "Camins 2 Dreams Fiddlestix Vineyard Grüner Veltliner",
+   "vintage": 2024,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/grunerveltlinerfront-6ac4b3cd2a526.png",
+   "source": "Decanter",
+   "date": "2026-12-23",
+   "price": null,
    "pick": true,
    "grapes": [
-    "Gewürztraminer",
-    "Cabernet Franc"
+    "Grüner Veltliner"
    ],
    "places": [
-    "Burgundy",
-    "Champagne",
-    "New York",
+    "Santa Barbara",
     "California"
    ],
    "types": [
-    "Sparkling",
     "White"
+   ],
+   "notes": [
+    "Grapefruit",
+    "Peach"
    ]
   },
   {
-   "title": "7 of the Best Moscato d’Astis From Italy’s Piedmont",
-   "url": "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
-   "source": "VinePair",
+   "title": "Camins 2 Dreams Hines Mail Road Syrah",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/zotovichsyrahfront-6ac4b3ad0070e.png",
+   "source": "Decanter",
    "date": "2026-12-23",
+   "price": null,
    "pick": true,
    "grapes": [
-    "Moscato"
+    "Syrah"
    ],
    "places": [
-    "Piedmont",
-    "Italy"
+    "Santa Barbara",
+    "California"
    ],
    "types": [
-    "Sparkling"
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackberry",
+    "Plum",
+    "Complex"
    ]
   },
   {
-   "title": "Highlights: Château Tahbilk Claret 1986 Victoria, Australia",
+   "title": "Château Tahbilk Claret",
+   "vintage": 1986,
    "url": "https://wineanorak.com/2026/12/23/highlights-chateau-tahbilk-claret-1986-victoria-australia/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/tahbilk-2-1024x575.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-23",
+   "price": null,
    "pick": true,
    "grapes": [
     "Syrah"
@@ -138,72 +598,414 @@
    ],
    "types": [
     "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Plum",
+    "Raspberry",
+    "Black pepper",
+    "Leather"
    ]
   },
   {
-   "title": "The women taking chances in Santa Barbara wine country",
+   "title": "Clementine Carter John Sebastiano Vineyard Picpoul Blanc",
+   "vintage": 2025,
    "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/clementine-carter-picpoul-blanc-bottle-110-6b25856ad77c1.jpeg",
    "source": "Decanter",
    "date": "2026-12-23",
-   "pick": false,
-   "grapes": [],
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Picpoul"
+   ],
    "places": [
     "Santa Barbara",
     "California"
    ],
-   "types": []
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Peach",
+    "Flowers",
+    "Crisp"
+   ]
   },
   {
-   "title": "Deconstructing the Commander’s Palace Wine List: A Country-by-Country, Region-by-Region Breakdown",
-   "url": "https://www.grapecollective.com/commanders-palace-wine-list/",
-   "source": "Grape Collective",
+   "title": "Clementine Carter Mourvèdre",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/clementine-carter-mourvedre-sta-rita-hills-no-vintage-bottle-edit-6b25a9abad8d6.png",
+   "source": "Decanter",
    "date": "2026-12-23",
-   "pick": false,
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Mourvèdre"
+   ],
+   "places": [
+    "Santa Barbara",
+    "California"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackberry",
+    "Plum",
+    "Earth",
+    "Dried herbs"
+   ]
+  },
+  {
+   "title": "Fiddlehead Cellars Goosebury Sauvignon Blanc",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/fiddlehead-cellars-goosebury-sauvignon-blanc-2025-6b25a3e54685e.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-23",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Sauvignon Blanc"
+   ],
+   "places": [
+    "Santa Barbara",
+    "California"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Lime",
+    "Green apple",
+    "Peach",
+    "Flowers"
+   ]
+  },
+  {
+   "title": "Fiddlehead Cellars Seven Twenty Eight Fiddlestix Vineyard Pinot Noir",
+   "vintage": 2018,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/fiddlehead-cellars-seven-twenty-eight-fiddlestix-vineyard-pinot-noir-2018-6b25a4252af1c.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-23",
+   "price": null,
+   "pick": true,
    "grapes": [
     "Pinot Noir"
    ],
    "places": [
-    "Burgundy",
-    "Champagne",
-    "Oregon"
+    "Santa Barbara",
+    "California"
    ],
    "types": [
-    "Sparkling"
+    "Red"
+   ],
+   "notes": [
+    "Raspberry",
+    "Earth",
+    "Mushroom",
+    "Dried herbs",
+    "Orange peel"
    ]
   },
   {
-   "title": "What to drink with Christmas lunch",
-   "url": "https://www.theguardian.com/food/2026/dec/23/what-to-drink-with-christmas-lunch-wine",
-   "source": "The Guardian",
+   "title": "Future Perfect Wine Portico Hills Vineyard Grenache",
+   "vintage": 2024,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/future-perfect-wine-portico-hills-vineyard-grenache-2024-6b25a2c88c9b0.jpeg",
+   "source": "Decanter",
    "date": "2026-12-23",
+   "price": null,
    "pick": true,
-   "grapes": [],
-   "places": [
-    "Greece",
-    "France",
-    "Spain"
+   "grapes": [
+    "Grenache"
    ],
-   "types": []
-  },
-  {
-   "title": "The 7 Best Champagnes to Gift This Holiday (2026)",
-   "url": "https://vinepair.com/buy-this-booze/best-champagnes-for-gifting-2026/",
-   "source": "VinePair",
-   "date": "2026-12-22",
-   "pick": true,
-   "grapes": [],
    "places": [
-    "Champagne"
+    "Santa Barbara",
+    "California"
    ],
    "types": [
-    "Sparkling"
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Black pepper"
    ]
   },
   {
-   "title": "Hawke’s Bay Chardonnay: 12 of the best from the 2024 vintage show why this variety is becoming the star turn of this important New Zealand wine region",
+   "title": "Future Perfect Wine Sauvi B ‘Breakfast Wine’ Grassini Family Vineyard Sauvignon Blanc",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/future-perfect-wine-sauvi-b-breakfast-wine-grassini-family-vineyard-sauvignon-blanc-2025-6b25a1f89eeef.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-23",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Sauvignon Blanc"
+   ],
+   "places": [
+    "Santa Barbara",
+    "California"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Lime",
+    "Green apple",
+    "Pear",
+    "Flowers"
+   ]
+  },
+  {
+   "title": "La Morandina Moscato d’Asti",
+   "vintage": 2025,
+   "url": "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/good-wines-moscato-dasti-internals-la-morandina-2025.png",
+   "source": "VinePair",
+   "date": "2026-12-23",
+   "price": 16,
+   "pick": true,
+   "grapes": [
+    "Moscato"
+   ],
+   "places": [
+    "Piedmont"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Black pepper",
+    "Dried herbs",
+    "Apricot"
+   ]
+  },
+  {
+   "title": "La Spinetta ‘Bricco Quaglia’ Moscato d’Asti",
+   "vintage": 2025,
+   "url": "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/good-wines-moscato-dasti-internals-la-spinetta-bricco-quaglia-2025.png",
+   "source": "VinePair",
+   "date": "2026-12-23",
+   "price": 20,
+   "pick": true,
+   "grapes": [
+    "Moscato"
+   ],
+   "places": [
+    "Piedmont"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Black pepper",
+    "Dried herbs",
+    "Pear",
+    "Peach",
+    "Apricot"
+   ]
+  },
+  {
+   "title": "Lucas & Lewellen Chenin Blanc",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/lucas-lewellen-chenin-blanc-2025-6b258676438e4.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-23",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chenin Blanc"
+   ],
+   "places": [
+    "Santa Barbara",
+    "California"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Green apple",
+    "Pear",
+    "Peach",
+    "Apricot",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Marchesi di Barolo ‘Zagara’ Moscato d’Asti",
+   "vintage": 2024,
+   "url": "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/good-wines-moscato-dasti-internals-marchesi-di-barolo-zagara-2024.png",
+   "source": "VinePair",
+   "date": "2026-12-23",
+   "price": 16,
+   "pick": true,
+   "grapes": [
+    "Nebbiolo",
+    "Moscato"
+   ],
+   "places": [
+    "Piedmont"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Dried herbs",
+    "Lemon",
+    "Green apple",
+    "Tropical fruit",
+    "Apricot"
+   ]
+  },
+  {
+   "title": "Marchesi di Gresy ‘La Serra’ Moscato d’Asti",
+   "vintage": 2025,
+   "url": "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/good-wines-moscato-dasti-internals-marchesi-di-gresy-la-serra-2025.png",
+   "source": "VinePair",
+   "date": "2026-12-23",
+   "price": 20,
+   "pick": true,
+   "grapes": [
+    "Moscato"
+   ],
+   "places": [
+    "Piedmont"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Peach",
+    "Mineral",
+    "Orange peel",
+    "Light",
+    "Complex"
+   ]
+  },
+  {
+   "title": "Michele Chiarlo ‘Nivole’ Moscato d’Asti",
+   "vintage": 2025,
+   "url": "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/good-wines-moscato-dasti-internals-michele-chiarlo-nivole-2025.png",
+   "source": "VinePair",
+   "date": "2026-12-23",
+   "price": 19,
+   "pick": true,
+   "grapes": [
+    "Moscato"
+   ],
+   "places": [
+    "Piedmont"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Strawberry",
+    "Lime",
+    "Green apple",
+    "Pear",
+    "Honey"
+   ]
+  },
+  {
+   "title": "Sea Grape Cellars Hibbits Ranch Vineyard Rosé of Pinot Gris",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/central-coast/the-women-taking-chances-in-santa-barbara-wine-country/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/burgundy-bottle-blank-6b2baf8036b60.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-23",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Pinot Gris"
+   ],
+   "places": [
+    "Santa Barbara",
+    "California"
+   ],
+   "types": [
+    "Rosé"
+   ],
+   "notes": [
+    "Peach",
+    "Flowers",
+    "Apricot",
+    "Light"
+   ]
+  },
+  {
+   "title": "Terrabianca ‘Vignot’ Moscato d’Asti",
+   "vintage": 2025,
+   "url": "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/good-wines-moscato-dasti-internals-terrabianca-vignot-2025.png",
+   "source": "VinePair",
+   "date": "2026-12-23",
+   "price": 17,
+   "pick": true,
+   "grapes": [
+    "Moscato"
+   ],
+   "places": [
+    "Piedmont"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "A little sweet"
+   ]
+  },
+  {
+   "title": "Vietti Moscato d’Asti",
+   "vintage": 2025,
+   "url": "https://vinepair.com/good-wine-reviews/best-moscato-d-astis-piedmont/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/good-wines-moscato-dasti-internals-vietti-2025.png",
+   "source": "VinePair",
+   "date": "2026-12-23",
+   "price": 14,
+   "pick": true,
+   "grapes": [
+    "Moscato"
+   ],
+   "places": [
+    "Piedmont"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Dried herbs",
+    "Lemon",
+    "Lime",
+    "Pear",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Alchemy Chardonnay",
+   "vintage": 2024,
    "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211350-2-1024x646.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-22",
+   "price": null,
    "pick": true,
    "grapes": [
     "Chardonnay"
@@ -213,44 +1015,774 @@
    ],
    "types": [
     "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Vanilla",
+    "Lemon",
+    "Lime",
+    "Peach"
    ]
   },
   {
-   "title": "Christmas Wine: Saving Up for Rockford’s Black Shiraz",
-   "url": "https://wineeconomist.com/2026/12/22/black-shiaz/",
-   "source": "The Wine Economist",
+   "title": "Alpha Domus The Batten Chardonnay Special Reserve",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211355-2-1024x621.jpg",
+   "source": "Wine Anorak",
    "date": "2026-12-22",
-   "pick": false,
+   "price": null,
+   "pick": true,
    "grapes": [
-    "Syrah"
+    "Chardonnay"
    ],
    "places": [
-    "Australia"
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Pear",
+    "Peach",
+    "Honey",
+    "Almond"
+   ]
+  },
+  {
+   "title": "Askerne Reserve Chardonnay",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211360-2-1024x689.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-22",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Vanilla",
+    "Lemon",
+    "Tropical fruit",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Champagne Assailly ‘Mongamin’ Blanc de Blanc Grand Cru",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagnes-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-assailly-mongamin-blanc-de-blanc-grand-cru-nv.png",
+   "source": "VinePair",
+   "date": "2026-12-22",
+   "price": 105,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling",
+    "White"
+   ],
+   "notes": [
+    "Vanilla",
+    "Green apple",
+    "Peach",
+    "Almond",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Champagne Jeaunaux-Robin Le Dessous de la Cabane Rosé",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagnes-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-jeaunaux-robin-le-dessous-de-la-cabane-rose-nv-updated.png",
+   "source": "VinePair",
+   "date": "2026-12-22",
+   "price": 85,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling",
+    "Rosé"
+   ],
+   "notes": [
+    "Raspberry",
+    "Butter",
+    "Mineral",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Champagne Ullens ‘M’ Chardonnay Champagne Extra Brut",
+   "vintage": 2018,
+   "url": "https://vinepair.com/buy-this-booze/best-champagnes-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/11/50-best-wines-2026-internal-champagne-ullens-m-chardonnay-extra-brut-2018.jpg",
+   "source": "VinePair",
+   "date": "2026-12-22",
+   "price": 125,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Strawberry",
+    "Vanilla",
+    "Lemon",
+    "Flowers",
+    "Brioche"
+   ]
+  },
+  {
+   "title": "Clearview Estate Three Rows Chardonnay",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211356-2-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-22",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Grapefruit",
+    "Peach",
+    "Mineral",
+    "Brioche"
+   ]
+  },
+  {
+   "title": "Craggy Range Les Beaux Cailloux Chardonnay",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211353-2-1024x636.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-22",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Lemon",
+    "Pear",
+    "Peach",
+    "Mineral"
+   ]
+  },
+  {
+   "title": "Easthope Family Winegrowers Home Block Chardonnay",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211361-2-1024x642.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-22",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Pear",
+    "Peach",
+    "Honey",
+    "Mineral",
+    "Brioche"
+   ]
+  },
+  {
+   "title": "Helio Chardonnay",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211362-2-1024x640.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-22",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Lemon",
+    "Tropical fruit",
+    "Mineral",
+    "Brioche"
+   ]
+  },
+  {
+   "title": "Smith & Sheth Cru Chardonnay Heretaunga",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211352-2-1024x638.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-22",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Lemon",
+    "Grapefruit",
+    "Pear",
+    "Peach"
+   ]
+  },
+  {
+   "title": "Swift Chardonnay",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211354-2-1024x636.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-22",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Lime",
+    "Grapefruit",
+    "Tropical fruit",
+    "Brioche"
+   ]
+  },
+  {
+   "title": "Villa Maria Keltern Chardonnay",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211359-2-1024x694.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-22",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Pear",
+    "Peach",
+    "Brioche",
+    "Almond"
+   ]
+  },
+  {
+   "title": "Alain Chabanon Cinq Saut",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/alain-chabanon-cinq-saut-6a7ae5b44e334.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Languedoc",
+    "France"
    ],
    "types": [
     "Red"
+   ],
+   "notes": [
+    "Firm tannin",
+    "Complex"
    ]
   },
   {
-   "title": "A Guide to Chianti and Chianti Classico, in the Words of Its Winemakers",
-   "url": "https://www.grapecollective.com/a-guide-to-chianti-and-chianti-classico/",
-   "source": "Grape Collective",
-   "date": "2026-12-22",
-   "pick": false,
+   "title": "Ayala Brut Majeur",
+   "vintage": null,
+   "url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/ayala-6543a461cd30a.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
    "grapes": [],
    "places": [
-    "Tuscany"
+    "Champagne",
+    "France"
    ],
-   "types": []
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Green apple",
+    "Peach",
+    "Light",
+    "Crisp"
+   ]
   },
   {
-   "title": "Grignolino, the Rebel Red of Asti and Monferrato",
-   "url": "https://www.grapecollective.com/grignolino-rebel-red-asti-monferrato/",
-   "source": "Grape Collective",
-   "date": "2026-12-22",
-   "pick": false,
+   "title": "Bollinger PN AYC21",
+   "vintage": null,
+   "url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/30424-nm-c-6af6edfa06763-6b1fffb7e3ff9.png",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne",
+    "France"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Borgo Savaian Pinot Grigio",
+   "vintage": 2025,
+   "url": "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/borgo-savaian-pinot-grigio-collio-friuli-venezia-giulia-italy-2025-6b1be78d6192c.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
    "grapes": [
-    "Nebbiolo",
+    "Pinot Gris"
+   ],
+   "places": [
+    "Italy"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Pear",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Castello di Spessa Joy Pinot Grigio",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/castello-di-spessa-joy-pinot-grigio-collio-friuli-venezia-giulia-italy-2023-6b1be54f13f0f.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Pinot Gris"
+   ],
+   "places": [
+    "Italy"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Pear",
+    "Peach",
+    "Crisp",
+    "Complex"
+   ]
+  },
+  {
+   "title": "Charles Heidsieck Blanc de Blancs",
+   "vintage": null,
+   "url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/charles-heidsieck-blanc-de-blancs-nv-6565bbe655364-6b1ffd40b6cb4.png",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne",
+    "France"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Brioche"
+   ]
+  },
+  {
+   "title": "Château Calon Ségur",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-calon-segur-6b1fc1ee77b26.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Château Cos d'Estournel",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-cos-destournel-6b1fd21a11371.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Château Duhart-Milon",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-duhart-milon-6b1fbdef15a0d.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackberry",
+    "Blackcurrant",
+    "Violet",
+    "Cedar"
+   ]
+  },
+  {
+   "title": "Château Grand-Puy Ducasse",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-grand-puy-ducasse-6b1fc0c672e2a.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Château Grand-Puy-Lacoste",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-grand-puy-lacoste-6b1fd2581921e.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackcurrant",
+    "Tobacco",
+    "Earth",
+    "Chocolate"
+   ]
+  },
+  {
+   "title": "Château Haut-Bages Libéral",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-haut-bages-liberal-6b1fbdb5de3b1.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Château Haut-Batailley",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-haut-batailley-6b1fd34b5d069.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackcurrant",
+    "Vanilla",
+    "Cedar",
+    "Chocolate"
+   ]
+  },
+  {
+   "title": "Château La Nerthe Cuvée des Cadettes",
+   "vintage": 2016,
+   "url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/nerthe-cadettes-cndp-5a26df70db254.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Strawberry",
+    "Black pepper",
+    "Smooth",
+    "Long finish"
+   ]
+  },
+  {
+   "title": "Château Lagrange",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-lagrange-6b1fd36aa1210.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackberry",
+    "Violet",
+    "Vanilla",
+    "Tobacco"
+   ]
+  },
+  {
+   "title": "Château Léoville Barton",
+   "vintage": 2000,
+   "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/dec329leoville-bartonbottle-6b23e9b5e6f83.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Blackberry",
+    "Cedar",
+    "Full-bodied"
+   ]
+  },
+  {
+   "title": "Château Léoville-Barton",
+   "vintage": 2016,
+   "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chteau-loville-barton-68498089af0ef.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Blackberry",
+    "Blackcurrant",
+    "Cedar",
+    "Tobacco"
+   ]
+  },
+  {
+   "title": "Château Pichon Longueville Comtesse de Lalande",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-pichon-longueville-comtesse-de-lalande-6b1fc20f974e8.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Château Rauzan-Ségla",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chteau-rauzan-sgla-margaux-2me-cru-class-bordeaux-2020-609eaae0dd990.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Château Rayas",
+   "vintage": 2012,
+   "url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/rayas-675c20668a99a.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Smoke",
+    "Full-bodied"
+   ]
+  },
+  {
+   "title": "Philine Isabelle Barbera d’Alba",
+   "vintage": 2023,
+   "url": "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/phillineisabelle3-1024x584.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-21",
+   "price": null,
+   "pick": true,
+   "grapes": [
     "Barbera"
    ],
    "places": [
@@ -259,677 +1791,1135 @@
    ],
    "types": [
     "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Raspberry",
+    "Crisp",
+    "Firm tannin",
+    "Rich"
    ]
   },
   {
-   "title": "Philine Isabelle, new Piemonte superstar",
+   "title": "Philine Isabelle Barolo Preda",
+   "vintage": 2021,
    "url": "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/phillineisabelle5-1024x577.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-21",
-   "pick": false,
-   "grapes": [],
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Nebbiolo"
+   ],
    "places": [
     "Piedmont",
     "Italy"
    ],
-   "types": []
-  },
-  {
-   "title": "Panel tasting results: Classic Médoc Grand Cru Classé 2020",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
    "types": [
     "Red"
+   ],
+   "notes": [
+    "Black pepper",
+    "Mineral",
+    "Rich"
    ]
   },
   {
-   "title": "Magnum Force: Why this larger Champagne format is perfect in every way",
-   "url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/",
-   "source": "Decanter",
+   "title": "Philine Isabelle Dolcetto d’Alba",
+   "vintage": 2023,
+   "url": "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/phillineisabelle1-1024x577.jpg",
+   "source": "Wine Anorak",
    "date": "2026-12-21",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Champagne",
-    "France"
-   ],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "Andrew Jefford: 'I urge you to explore Uco’s most ambitious wines’",
-   "url": "https://www.decanter.com/wine/mendoza/andrew-jefford-i-urge-you-to-explore-ucos-most-ambitious-wines/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": false,
-   "grapes": [
-    "Malbec"
-   ],
-   "places": [
-    "Argentina"
-   ],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "Matt Walls' favourite bottles from a year of surprises",
-   "url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
-   "source": "Decanter",
-   "date": "2026-12-21",
+   "price": null,
    "pick": true,
-   "grapes": [],
-   "places": [
-    "Rhône",
-    "Provence",
-    "Australia",
-    "France"
+   "grapes": [
+    "Dolcetto"
    ],
-   "types": []
+   "places": [
+    "Piedmont",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Raspberry",
+    "Crisp",
+    "Firm tannin",
+    "Rich"
+   ]
   },
   {
-   "title": "Two centuries of Léoville Barton: The château that never forgets who buys its wines",
-   "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
-   "source": "Decanter",
+   "title": "Philine Isabelle Langhe Nebbiolo",
+   "vintage": 2022,
+   "url": "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/phillineisabelle2-1024x577.jpg",
+   "source": "Wine Anorak",
    "date": "2026-12-21",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Nebbiolo"
    ],
-   "types": []
+   "places": [
+    "Piedmont",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Raspberry",
+    "Mineral",
+    "Full-bodied"
+   ]
   },
   {
-   "title": "Collio Pinot Grigio: What matters more –terroir or winemaking?",
-   "url": "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": false,
+   "title": "Charteris Wines Chardonnay",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris5-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "Australia"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Vanilla",
+    "Lemon",
+    "Peach",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Charteris Wines Le Fauve Pinot Gris",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris4-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
    "grapes": [
     "Pinot Gris"
    ],
    "places": [
-    "Veneto",
-    "Italy"
+    "Australia"
    ],
    "types": [
     "White"
-   ]
-  },
-  {
-   "title": "The Best Cabernet Sauvignon for Every Budget",
-   "url": "https://www.wineenthusiast.com/ratings/wine-ratings/best-cabernet-sauvignon-for-every-budget/",
-   "source": "Wine Enthusiast",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [
-    "Cabernet Sauvignon"
    ],
-   "places": [],
-   "types": [
-    "Red"
+   "notes": [
+    "Flowers"
    ]
   },
   {
-   "title": "Charteris: great wines from Australia’s Hunter Valley and New Zealand’s Central Otago",
+   "title": "Charteris Wines Le Fauve Rosé",
+   "vintage": 2024,
    "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris7-1024x683.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-20",
-   "pick": false,
-   "grapes": [
-    "Pinot Noir",
-    "Syrah",
-    "Semillon"
-   ],
-   "places": [
-    "Australia",
-    "New Zealand"
-   ],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "How Carpineto Helped Transform Tuscan Winemaking",
-   "url": "https://www.grapecollective.com/carpineto-transform-tuscan-winemaking/",
-   "source": "Grape Collective",
-   "date": "2026-12-20",
-   "pick": false,
-   "grapes": [
-    "Sangiovese"
-   ],
-   "places": [
-    "Tuscany",
-    "Italy"
-   ],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "Bonnigal-Bodet, a relatively new Loire domaine making some impressive Chenin and Côt",
-   "url": "https://wineanorak.com/2026/12/19/bonnigal-bodet-a-relatively-new-loire-domaine-making-some-impressive-chenin-and-cot/",
-   "source": "Wine Anorak",
-   "date": "2026-12-19",
-   "pick": false,
-   "grapes": [
-    "Malbec",
-    "Chenin Blanc"
-   ],
-   "places": [
-    "Loire"
-   ],
-   "types": [
-    "Red",
-    "White"
-   ]
-  },
-  {
-   "title": "Highlights: Château Smith Haut Lafitte Graves Blanc 2009 Bordeaux",
-   "url": "https://wineanorak.com/2026/12/19/highlights-chateau-smith-haut-lafitte-graves-blanc-2009-bordeaux/",
-   "source": "Wine Anorak",
-   "date": "2026-12-19",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux"
-   ],
-   "types": []
-  },
-  {
-   "title": "Highlights: Champagne Palmer Grands Terroirs 2018",
-   "url": "https://wineanorak.com/2026/12/18/highlights-champagne-palmer-grands-terroirs-2018/",
-   "source": "Wine Anorak",
-   "date": "2026-12-18",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Champagne"
-   ],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixas",
-   "url": "https://www.decanter.com/wine/deiva-tempos-vega-sicilia-unveils-new-project-in-rias-baixa/",
-   "source": "Decanter",
-   "date": "2026-12-18",
-   "pick": false,
-   "grapes": [
-    "Albariño"
-   ],
-   "places": [
-    "Galicia",
-    "Spain"
-   ],
-   "types": []
-  },
-  {
-   "title": "A Guide to Champagne: Why Extra Dry Is Sweeter Than Brut (and Other Things Nobody Tells You)",
-   "url": "https://www.grapecollective.com/guide-to-champagne-extra-dry-vs-brut/",
-   "source": "Grape Collective",
-   "date": "2026-12-18",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Champagne"
-   ],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "Sticky, sweet and great with stilton: the best dessert wines to pour this Christmas",
-   "url": "https://www.theguardian.com/food/2026/dec/18/best-dessert-wines-christmas",
-   "source": "The Guardian",
-   "date": "2026-12-18",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Portugal",
-    "France",
-    "Spain"
-   ],
-   "types": [
-    "Dessert"
-   ]
-  },
-  {
-   "title": "We Asked 12 Sommeliers: What’s the Most Underrated Champagne? (2026)",
-   "url": "https://vinepair.com/articles/wa-somms-underrated-champagne-2026/",
-   "source": "VinePair",
-   "date": "2026-12-17",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Champagne"
-   ],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "Panel tasting results: 'Rewarding' 2018 and 2019 Vintage Champagnes",
-   "url": "https://www.decanter.com/wine/champagne/panel-tasting-results-rewarding-2018-and-2019-vintage-champagnes/",
-   "source": "Decanter",
-   "date": "2026-12-17",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Champagne",
-    "France"
-   ],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "New Zealand Pinot Noir Report 2026",
-   "url": "https://www.decanter.com/wine/new-zealand/new-zealand-pinot-noir-report-2026/",
-   "source": "Decanter",
-   "date": "2026-12-17",
-   "pick": false,
-   "grapes": [
-    "Pinot Noir"
-   ],
-   "places": [
-    "New Zealand"
-   ],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "This small Italian region is using a native grape to make thrillingly original sparkling wines",
-   "url": "https://www.decanter.com/wine/veneto/this-small-italian-region-is-using-a-native-grape-to-make-thrillingly-original-sparkling-wines/",
-   "source": "Decanter",
-   "date": "2026-12-17",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Veneto",
-    "Italy"
-   ],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "Avignonesi Poggetto di Sopra Nobile di Montepulciano Review",
-   "url": "https://www.reversewinesnob.com/avignonesi-poggetto-di-sopra-nobile-di-montepulciano/",
-   "source": "Reverse Wine Snob",
-   "date": "2026-12-17",
-   "pick": true,
-   "grapes": [
-    "Sangiovese"
-   ],
-   "places": [
-    "Italy"
-   ],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "Trader Joe’s The Originals Cab Sauv Review",
-   "url": "https://www.reversewinesnob.com/trader-joes-the-originals-cab-sauv/",
-   "source": "Reverse Wine Snob",
-   "date": "2026-12-17",
-   "pick": true,
-   "grapes": [
-    "Cabernet Sauvignon"
-   ],
-   "places": [],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "Mount Etna’s Tenute Nicosia: More than a Thousand Words!",
-   "url": "https://wineeconomist.com/2026/12/15/nicosia/",
-   "source": "The Wine Economist",
-   "date": "2026-12-15",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Sicily",
-    "Italy"
-   ],
-   "types": []
-  },
-  {
-   "title": "Decanter Flavours Spain & Portugal",
-   "url": "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/",
-   "source": "Decanter",
-   "date": "2026-12-15",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Portugal",
-    "Spain"
-   ],
-   "types": []
-  },
-  {
-   "title": "'Today's fires are different,' says Daniel Landi of Comando G",
-   "url": "https://www.decanter.com/wine/central-spain/todays-fires-are-different-says-daniel-landi-of-comando-g/",
-   "source": "Decanter",
-   "date": "2026-12-15",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Spain"
-   ],
-   "types": []
-  },
-  {
-   "title": "International Pinot Meunier Day: 15 to try",
-   "url": "https://www.decanter.com/wine/pinot-meunier/international-pinot-meunier-day/",
-   "source": "Decanter",
-   "date": "2026-12-15",
-   "pick": true,
-   "grapes": [],
-   "places": [],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "Chablis 2025 Vintage Report: A sun-kissed harvest of surprising balance",
-   "url": "https://www.decanter.com/wine/chablis/chablis-2025-a-sun-kissed-vintage-of-surprising-balance/",
-   "source": "Decanter",
-   "date": "2026-12-14",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Burgundy",
-    "France"
-   ],
-   "types": []
-  },
-  {
-   "title": "Chablis 2025: Score tables",
-   "url": "https://www.decanter.com/wine/chablis/chablis-2025-score-tables/",
-   "source": "Decanter",
-   "date": "2026-12-14",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Burgundy",
-    "France"
-   ],
-   "types": []
-  },
-  {
-   "title": "Finding value in the 2025 Chablis vintage: Top tips and top picks",
-   "url": "https://www.decanter.com/wine/chablis/finding-value-in-the-2025-chablis-vintage-top-tips-and-top-picks/",
-   "source": "Decanter",
-   "date": "2026-12-14",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Burgundy",
-    "France"
-   ],
-   "types": []
-  },
-  {
-   "title": "Inside Chablis 2025: The winemakers shaping the region's future",
-   "url": "https://www.decanter.com/wine/chablis/inside-chablis-2025-the-winemakers-shaping-the-regions-future/",
-   "source": "Decanter",
-   "date": "2026-12-14",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Burgundy",
-    "France"
-   ],
-   "types": []
-  },
-  {
-   "title": "Under 30s Wine Trade Sips: Isobel, 26",
-   "url": "https://www.decanter.com/wine/sparkling-wine/under-30s-wine-trade-sips-isobel-26/",
-   "source": "Decanter",
-   "date": "2026-12-14",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "France"
-   ],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "Why Flying Saucers Are Banned From Châteauneuf-du-Pape (and Why the Wine Is Worth the Trip)",
-   "url": "https://www.grapecollective.com/why-ufos-are-banned-in-chateauneuf-du-pape/",
-   "source": "Grape Collective",
-   "date": "2026-12-14",
-   "pick": false,
-   "grapes": [
-    "Grenache"
-   ],
-   "places": [
-    "Rhône",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "Deconstructing the Musso & Frank Grill Wine List: A Country-by-Country, Region-by-Region Breakdown",
-   "url": "https://www.grapecollective.com/musso-and-frank-wine-list/",
-   "source": "Grape Collective",
-   "date": "2026-12-13",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "Napa"
-   ],
-   "types": []
-  },
-  {
-   "title": "The Best of Martinborough Pinot Noir: Tasting the 2024 Wairarapa Selection",
-   "url": "https://www.vinography.com/2026/12/the-best-of-martinborough-pinot-noir-tasting-the-2024-wairarapa-selection",
-   "source": "Vinography",
-   "date": "2026-12-12",
-   "pick": true,
-   "grapes": [
-    "Pinot Noir"
-   ],
-   "places": [
-    "New Zealand"
-   ],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "The 7 Best White Wines to Gift This Holiday (2026)",
-   "url": "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
-   "source": "VinePair",
-   "date": "2026-12-11",
-   "pick": true,
-   "grapes": [],
-   "places": [],
-   "types": [
-    "White"
-   ]
-  },
-  {
-   "title": "The Best Lesson We Learned About Buying Wines for a Party",
-   "url": "https://www.grapecollective.com/best-lesson-about-buying-wines-for-a-party/",
-   "source": "Grape Collective",
-   "date": "2026-12-11",
-   "pick": true,
-   "grapes": [
-    "Grüner Veltliner"
-   ],
-   "places": [
-    "Veneto",
-    "Austria",
-    "France",
-    "Italy"
-   ],
-   "types": [
-    "Sparkling",
-    "Red",
-    "Rosé"
-   ]
-  },
-  {
-   "title": "Transport Yourself to the Southeast of France With Sun-soaked Wines From the IGP Méditerranée",
-   "url": "https://vinepair.com/articles/igp-mediterranee/",
-   "source": "VinePair",
-   "date": "2026-12-10",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "France"
-   ],
-   "types": [
-    "Rosé"
-   ]
-  },
-  {
-   "title": "The 10 Most Expensive Bordeaux Wines in the World (2026)",
-   "url": "https://vinepair.com/articles/most-expensive-bordeaux-wines-2026/",
-   "source": "VinePair",
-   "date": "2026-12-10",
-   "pick": false,
-   "grapes": [
-    "Cabernet Sauvignon",
-    "Merlot",
-    "Cabernet Franc"
-   ],
-   "places": [
-    "Bordeaux"
-   ],
-   "types": [
-    "Red"
-   ]
-  },
-  {
-   "title": "The 25 Best Champagnes for 2026",
-   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
-   "source": "VinePair",
-   "date": "2026-12-10",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Champagne",
-    "France"
-   ],
-   "types": [
-    "Sparkling"
-   ]
-  },
-  {
-   "title": "Lambrusco Explained: A Guide to Italy’s Sparkling Red",
-   "url": "https://www.grapecollective.com/lambrusco-guide/",
-   "source": "Grape Collective",
-   "date": "2026-12-10",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Italy"
-   ],
-   "types": [
-    "Sparkling",
-    "Red"
-   ]
-  },
-  {
-   "title": "The 22 Best Under-$30 Wines of 2026",
-   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
-   "source": "VinePair",
-   "date": "2026-12-08",
-   "pick": true,
-   "grapes": [],
-   "places": [],
-   "types": [
-    "Red",
-    "White"
-   ]
-  },
-  {
-   "title": "10 of the best Australian sparkling wines (plus two non-alcoholic styles) for budgets big and small",
-   "url": "https://www.theguardian.com/food/2026/dec/03/10-best-value-australian-sparkling-wines-non-alcoholic-cheap-expensive",
-   "source": "The Guardian",
-   "date": "2026-12-03",
+   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "Australia"
    ],
    "types": [
-    "Sparkling"
+    "Rosé"
+   ],
+   "notes": [
+    "Red cherry",
+    "Plum",
+    "Strawberry",
+    "Black pepper",
+    "Lemon"
    ]
   },
   {
-   "title": "Bubble trouble? Festive fizz that’s both delicious and affordable",
-   "url": "https://www.theguardian.com/food/2026/dec/03/bubble-trouble-festive-fizz-thats-both-delicious-and-affordable",
-   "source": "The Guardian",
-   "date": "2026-12-03",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "Portugal",
-    "France",
-    "Italy"
+   "title": "Charteris Wines Pinot Noir",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris11-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Pinot Noir"
    ],
-   "types": []
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry"
+   ]
   },
   {
-   "title": "Wine & Identity: NY Cab Franc & EU Garnacha/Grenache",
-   "url": "https://wineeconomist.com/2026/12/01/nb-12-27/",
-   "source": "The Wine Economist",
-   "date": "2026-12-01",
-   "pick": false,
+   "title": "Charteris Wines Pokolbin Selection Semillon",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris3-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
    "grapes": [
-    "Grenache",
-    "Cabernet Franc"
+    "Semillon"
+   ],
+   "places": [
+    "Australia"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Grapefruit",
+    "Pear",
+    "Flowers"
+   ]
+  },
+  {
+   "title": "Charteris Wines Queensbury Chardonnay The Willow Bell Vineyard",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris6-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Grapefruit",
+    "Pear",
+    "Peach",
+    "Mineral"
+   ]
+  },
+  {
+   "title": "Charteris Wines Semillon",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris1-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Semillon"
+   ],
+   "places": [
+    "Australia"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Charteris Wines Shiraz",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris22-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Syrah"
+   ],
+   "places": [
+    "Australia"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Raspberry",
+    "Smooth",
+    "Crisp",
+    "Firm tannin"
+   ]
+  },
+  {
+   "title": "Charteris Wines The Georgetown Vineyard Pinot Noir",
+   "vintage": 2023,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris10-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Pinot Noir"
+   ],
+   "places": [
+    "New Zealand"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Mineral",
+    "Light",
+    "Firm tannin"
+   ]
+  },
+  {
+   "title": "Charteris Wines The Pokolbin Selection Shiraz",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris20-1024x683.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-20",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Syrah"
+   ],
+   "places": [
+    "Australia"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Blackberry",
+    "Black pepper"
+   ]
+  },
+  {
+   "title": "Bonnigal-Bodet Clos de Beauce Chenin",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/19/bonnigal-bodet-a-relatively-new-loire-domaine-making-some-impressive-chenin-and-cot/",
+   "img": "https://wineanorak.com/wp-content/uploads/2022/12/P2171043.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-19",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chenin Blanc"
+   ],
+   "places": [
+    "Loire",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Bonnigal-Bodet Electron Libre Chenin Blanc",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/19/bonnigal-bodet-a-relatively-new-loire-domaine-making-some-impressive-chenin-and-cot/",
+   "img": "https://wineanorak.com/wp-content/uploads/2022/12/P2171042.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-19",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chenin Blanc"
+   ],
+   "places": [
+    "Loire",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Mineral",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Bonnigal-Bodet Huis Clos Chenin",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/19/bonnigal-bodet-a-relatively-new-loire-domaine-making-some-impressive-chenin-and-cot/",
+   "img": "https://wineanorak.com/wp-content/uploads/2022/12/P2171044.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-19",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chenin Blanc"
+   ],
+   "places": [
+    "Loire",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Mineral",
+    "Flowers"
+   ]
+  },
+  {
+   "title": "Bonnigal-Bodet Mont Luma Côt",
+   "vintage": 2022,
+   "url": "https://wineanorak.com/2026/12/19/bonnigal-bodet-a-relatively-new-loire-domaine-making-some-impressive-chenin-and-cot/",
+   "img": "https://wineanorak.com/wp-content/uploads/2022/12/P2171046.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-19",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Malbec"
+   ],
+   "places": [
+    "Loire",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackberry"
+   ]
+  },
+  {
+   "title": "Bonnigal-Bodet Séminées Côt",
+   "vintage": 2022,
+   "url": "https://wineanorak.com/2026/12/19/bonnigal-bodet-a-relatively-new-loire-domaine-making-some-impressive-chenin-and-cot/",
+   "img": "https://wineanorak.com/wp-content/uploads/2022/12/P2171047.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-19",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Malbec"
+   ],
+   "places": [
+    "Loire",
+    "France"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackberry",
+    "Crisp",
+    "Firm tannin"
+   ]
+  },
+  {
+   "title": "Château Smith Haut Lafitte Graves Blanc",
+   "vintage": 2009,
+   "url": "https://wineanorak.com/2026/12/19/highlights-chateau-smith-haut-lafitte-graves-blanc-2009-bordeaux/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P1001093.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-19",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Bordeaux",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Grapefruit",
+    "Honey",
+    "Brioche",
+    "Almond"
+   ]
+  },
+  {
+   "title": "Avignonesi Poggetto di Sopra Nobile di Montepulciano",
+   "vintage": 2021,
+   "url": "https://www.reversewinesnob.com/avignonesi-poggetto-di-sopra-nobile-di-montepulciano/",
+   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/avignonesi-poggetto-di-sopra-nobile-di-montepulciano.jpg",
+   "source": "Reverse Wine Snob",
+   "date": "2026-12-17",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Sangiovese"
+   ],
+   "places": [
+    "Tuscany"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Vanilla",
+    "Earth",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Trader Joe's The Originals Cab Sauv",
+   "vintage": 2023,
+   "url": "https://www.reversewinesnob.com/trader-joes-the-originals-cab-sauv/",
+   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/the-originals-horse-heaven-hills-cab-sauv-2023-trader-joes.jpg",
+   "source": "Reverse Wine Snob",
+   "date": "2026-12-17",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
    ],
    "places": [],
    "types": [
     "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Black pepper",
+    "Vanilla",
+    "Cedar",
+    "Brioche"
    ]
   },
   {
-   "title": "California’s Other Pinot",
-   "url": "https://www.vinography.com/2026/11/californias-other-pinot",
-   "source": "Vinography",
-   "date": "2026-11-28",
-   "pick": false,
-   "grapes": [],
-   "places": [
-    "California"
+   "title": "Abbott Claim Eola-Amity Hills Chardonnay",
+   "vintage": 2023,
+   "url": "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/07/btb-chardonnay-internal-abbott-claim-eola-amity-hills-2023.jpg",
+   "source": "VinePair",
+   "date": "2026-12-11",
+   "price": 85,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
    ],
-   "types": []
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Vanilla",
+    "Green apple",
+    "Mineral",
+    "Rich"
+   ]
   },
   {
-   "title": "Vinography Unboxed: Week of 11/8/26",
-   "url": "https://www.vinography.com/2026/11/vinography-unboxed-week-of-11-8-26",
-   "source": "Vinography",
-   "date": "2026-11-15",
+   "title": "Common Wealth Crush Co. Party Kiwi",
+   "vintage": 2025,
+   "url": "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-common-wealth-crush-co-party-kiwi-2025.jpg",
+   "source": "VinePair",
+   "date": "2026-12-11",
+   "price": 32,
+   "pick": true,
+   "grapes": [],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Tropical fruit",
+    "Melon",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Famille Descombe Chablis Les Oiseaux",
+   "vintage": 2023,
+   "url": "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/07/btb-chardonnay-internal-famille-descombe-chablis-les-oiseaux-2023.jpg",
+   "source": "VinePair",
+   "date": "2026-12-11",
+   "price": 43,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "Burgundy"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Crisp",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Forlorn Hope Chardonnay",
+   "vintage": 2021,
+   "url": "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/07/btb-chardonnay-internal-forlorn-hope-2021.jpg",
+   "source": "VinePair",
+   "date": "2026-12-11",
+   "price": 38,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Flowers",
+    "Almond",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Umani Ronchi Casal di Serra Verdicchio dei Castelli di Jesi",
+   "vintage": 2024,
+   "url": "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/11/50-best-wines-2026-internal-umani-ronchi-casal-di-serra-verdicchio-2024.jpg",
+   "source": "VinePair",
+   "date": "2026-12-11",
+   "price": 23,
+   "pick": true,
+   "grapes": [
+    "Verdicchio"
+   ],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Almond",
+    "Full-bodied",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Zuccardi Finca Los Membrillos Sémillon",
+   "vintage": 2023,
+   "url": "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/11/50-best-wines-2026-internal-zuccardi-finca-los-membrillos-semillon-2023.jpg",
+   "source": "VinePair",
+   "date": "2026-12-11",
+   "price": 134,
+   "pick": true,
+   "grapes": [
+    "Semillon"
+   ],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Vanilla",
+    "Lemon",
+    "Lime",
+    "Butter"
+   ]
+  },
+  {
+   "title": "Champagne Henriot Brut Rosé",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-henriot-brut-rose-nv.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 80,
    "pick": true,
    "grapes": [],
    "places": [
-    "Napa"
+    "Champagne"
    ],
-   "types": []
+   "types": [
+    "Sparkling",
+    "Rosé"
+   ],
+   "notes": [
+    "Strawberry",
+    "Lemon",
+    "Mineral",
+    "Flowers",
+    "Brioche"
+   ]
+  },
+  {
+   "title": "Champagne Hervé Rafflin La Nature’l Premier Cru Extra Brut",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-herve-rafflin-1er-cru-la-natural-extra-brut-nv.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 47,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Strawberry",
+    "Green apple",
+    "Mineral",
+    "Apricot",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Champagne Jean Velut Premier Temps",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-jean-velut-premier-temps-nv.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 55,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Lemon",
+    "Grapefruit",
+    "Mineral",
+    "Light",
+    "Smooth"
+   ]
+  },
+  {
+   "title": "Champagne Mandois Blanc de Blancs",
+   "vintage": 2021,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internal-mandois-blanc-de-blancs-updated.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 60,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Mineral",
+    "Flowers",
+    "Brioche",
+    "Orange peel",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Champagne Pertois-Moriset Les Quatre Grand Cru",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-pertois-moriset-les-quatre-grand-cru-nv.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 69,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Green apple",
+    "Peach",
+    "Almond",
+    "Smooth",
+    "Complex"
+   ]
+  },
+  {
+   "title": "Champagne Philippe Gonet ‘Signature’ Blanc de Blancs Brut",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-philippe-gonet-signature-blanc-de-blancs-brut-nv.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 70,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Black pepper",
+    "Lemon",
+    "Grapefruit",
+    "Mineral",
+    "Flowers"
+   ]
+  },
+  {
+   "title": "Domaine Lagille L’Inattendue Champagne",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-domaine-lagille-linattendue-nv.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 55,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Flowers",
+    "Brioche",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Krug Grande Cuvée 174ème Édition",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-krug-grande-cuvee-174eme-edition.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 270,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Veuve Clicquot Brut Yellow Label Champagne",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-veuve-clicquot-brut-yellow-label.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 62,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Mineral",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Yann Alexandre Brut Noir Champagne",
+   "vintage": null,
+   "url": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/12/btb-champagne-2026-internals-yann-alexandre-brut-noir-nv.png",
+   "source": "VinePair",
+   "date": "2026-12-10",
+   "price": 75,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Lemon",
+    "Pear",
+    "Brioche",
+    "Complex"
+   ]
+  },
+  {
+   "title": "Borgo Conventi Sauvignon",
+   "vintage": 2024,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-borgo-conventi-2024.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 22,
+   "pick": true,
+   "grapes": [
+    "Sauvignon Blanc"
+   ],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Lemon",
+    "Peach",
+    "Mineral",
+    "Grass"
+   ]
+  },
+  {
+   "title": "Dogwood & Thistle Wine Company Monticello Sauvignon Blanc",
+   "vintage": 2025,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-dogwood-and-thistle-wine-company-2025.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 26,
+   "pick": true,
+   "grapes": [
+    "Sauvignon Blanc"
+   ],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Lemon",
+    "Green apple",
+    "Mineral",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Erste + Neue Alto Adige Sauvignon",
+   "vintage": 2025,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-erste-neue-alto-adige-2025.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 25,
+   "pick": true,
+   "grapes": [
+    "Sauvignon Blanc"
+   ],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Grapefruit",
+    "Green apple",
+    "Grass",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Georges Duboeuf Domaine Les Chenevières Mâcon-Villages",
+   "vintage": 2023,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/07/btb-chardonnay-internal-georges-duboeuf-domaine-macon-villages-2023.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 28,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "Burgundy"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Mineral",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Henri Dufrères Bourgogne Blanc",
+   "vintage": 2023,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/07/btb-chardonnay-internal-henri-dufreres-bourgogne-2023.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 20,
+   "pick": true,
+   "grapes": [
+    "Chardonnay"
+   ],
+   "places": [
+    "Burgundy"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Flowers",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Joseph-Jibril Wines blanc.",
+   "vintage": 2025,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-joseph-jibriil-2025.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 25,
+   "pick": true,
+   "grapes": [],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Lemon",
+    "Tropical fruit",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Marinič Goriška Brda",
+   "vintage": 2020,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-marinic-goriska-brda-2020.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 26,
+   "pick": true,
+   "grapes": [],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Dried herbs",
+    "Lemon",
+    "Tropical fruit",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Stolpman Vineyards Santa Barbara County Sauvignon Blanc",
+   "vintage": 2025,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-stolpman.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 24,
+   "pick": true,
+   "grapes": [
+    "Sauvignon Blanc"
+   ],
+   "places": [
+    "Santa Barbara"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Dried herbs",
+    "Lemon",
+    "Tropical fruit",
+    "Crisp",
+    "Complex"
+   ]
+  },
+  {
+   "title": "The Storm Cellar Sauvignon Blanc",
+   "vintage": 2025,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-the-storm-cellar-2025.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 26,
+   "pick": true,
+   "grapes": [
+    "Sauvignon Blanc"
+   ],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Mineral",
+    "Apricot",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Vignobles Berthier Coteaux du Giennois Blanc",
+   "vintage": 2024,
+   "url": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+   "img": "https://vinepair.com/wp-content/uploads/2026/08/btb-sauvignon-blanc-2026-internals-vignobles-berthier-coteaux-du-giennois-2024.jpg",
+   "source": "VinePair",
+   "date": "2026-12-08",
+   "price": 26,
+   "pick": true,
+   "grapes": [],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Dried herbs",
+    "Lemon",
+    "Grapefruit",
+    "Mineral",
+    "Flowers"
+   ]
   }
  ]
 }
