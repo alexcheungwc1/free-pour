@@ -1,7 +1,7 @@
 // Keeps the app working without signal. Files are fetched fresh when possible, so updates arrive,
 // with a saved copy as backup. Free Birdie and Free Range share this address, so only touch our own caches.
-const APP = 'fp-app-v1';
-const FILES = ['./', 'index.html', 'app.js', 'core.js', 'claude.js', 'style.css', 'manifest.webmanifest', 'icon-180.png', 'hero.jpg'];
+const APP = 'fp-app-v2';
+const FILES = ['./', 'index.html', 'app.js', 'core.js', 'claude.js', 'taste.js', 'style.css', 'manifest.webmanifest', 'icon-180.png', 'hero.jpg', 'feed.json'];
 self.addEventListener('install', e => e.waitUntil(caches.open(APP).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('fp-app-') && k !== APP).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

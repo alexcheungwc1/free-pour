@@ -14,6 +14,10 @@ Each wine type has a color mark. The type is also written out, so color is never
 | Scan | What are you looking at? | Scan a label |
 | Taste | Your average rating | None: this is for reading |
 | Pair | What are you having? | What should I open? |
+| Feed | The story that best fits your taste | Read it |
+
+## Swipes
+On a wine in the Cellar list, right deletes (after confirming) and left stars. Both are also buttons on the wine. Everywhere else a sideways swipe changes tabs.
 
 ## Hero
 Shows the label photo of the bottle to drink next, or the built-in vineyard when it has none.
