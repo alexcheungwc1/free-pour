@@ -3,6 +3,7 @@ name: Refresh the feed
 on:
   schedule: [{ cron: '17 11 * * *' }]
   workflow_dispatch:
+  push: { branches: [main], paths: [tools/feed.js, .github/workflows/feed.yml] }
 permissions:
   contents: write
   pages: write
