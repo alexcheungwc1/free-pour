@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Only this site's own code can run, and the only outside address it can reach is Claude's. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.anthropic.com; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'">
+<title>Free Pour</title>
+<meta name="description" content="A personal wine cellar, tasting journal and pairing guide.">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#f7f2f2">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#140c0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Free Pour">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="glow"></div>
+<aside id="drawer" aria-label="Settings and more" tabindex="-1" inert hidden></aside>
+<div id="bar" class="pane mid" aria-hidden="true"></div>
+<main id="page"></main>
+<div id="peek" aria-hidden="true" inert hidden></div>
+<div id="veil" hidden></div>
+<nav id="tabs" aria-label="Main"><div id="grow"><div id="menu"></div></div><div id="keys"></div></nav>
+<div id="shade" hidden></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1" hidden></div>
+<div id="toast" role="status"></div>
+<noscript>This app needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
