@@ -6,7 +6,6 @@ A free, personal wine cellar, tasting journal and pairing guide that runs in a p
 - `core.js`: drinking windows, match score, pairing, tasting journeys, grape guide, CSV and backup checks
 - `taste.js`: suggested tasting notes, reading notes you type, and step-up styles
 - `feed.json`: wines for the Feed tab, refreshed daily by `.github/workflows/feed.yml` running `tools/feed.js`
-- `claude.js`: optional calls to Claude for photo scanning, open questions and finding bottles on the web
 - `sw.js`: keeps the app available without signal
 - `DESIGN.md`: the design rules every screen follows
 - `tools/`: tests (`node --test tools/*.test.js`) and the script that draws the vineyard pictures (`python tools/art.py`)
@@ -19,14 +18,21 @@ A free, personal wine cellar, tasting journal and pairing guide that runs in a p
 
 ## Scanning
 
-To add a wine, photograph its label. Claude fills in the producer, year, grapes, region, taste, food and drinking window, you check it, and one tap adds it. To move a whole collection in, use Import a CSV.
+Claude reads the photos in your own Claude app, so there is no API key and nothing extra to pay.
 
-Claude reads the photos, in one of two ways:
+1. Tap **Scan a wine**. Claude opens with the question filled in. It is copied too, so paste it if it is missing.
+2. Add a photo of the label and send.
+3. Copy the answer, come back and tap **Paste answer**.
 
-- **Your Claude app, no key:** the app gives you a question to copy. Paste it into Claude with the photo, then paste the answer back.
-- **Your own API key, one tap:** create a key in the Claude Console and paste it under Menu > Settings and more > Connect Claude. It is billed per use. The key is kept in this browser, sent only to Anthropic, and left out of backups. Other pages on the same web address could read it, so use a key made only for this app with a low spend limit.
+The app shows the producer, year, grapes, region, taste, food and drinking window. Check it, add a photo if you like, then choose:
 
-Never put a key in this repository. Wine facts from Claude, and those filled in from the grape, are estimates.
+- **I tried it**: goes on your tried list and asks for your rating. No bottle is added.
+- **Add to cellar**: for bottles you own.
+- **Save to wishlist**: for wines you want.
+
+A wine can be both tried and in your cellar. The Taste tab ranks everything you tried by your stars and suggests similar or better styles. Several labels in one question work too. If the phone closes the app meanwhile, it reopens at the same step for an hour. To move a whole collection in, use Import a CSV.
+
+Questions about lists, shelves, finding bottles and pairing include a summary of your cellar and ratings. Those are only copied, never put in a link. Wine facts from Claude, and those filled in from the grape, are estimates.
 
 ## The feed
 
@@ -34,7 +40,7 @@ Once a day a GitHub job checks four wine sites, opens new articles and lists the
 
 To add a site, add it to `SOURCES`, write its reader in `READ` (both in `tools/feed.js`), and allow its photo address in `index.html`.
 
-**Find bottles like mine** asks Claude to search the web. With your own key, web searches are billed on top of the usual cost, and links that were not in the search results are dropped.
+**Find bottles like mine** asks Claude to search the web. It works the same way: copy the question, paste the answer. The app does not check the links.
 
 ## Your data
 

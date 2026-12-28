@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import * as C from '../core.js';
 import { parseFeed, merge, winesIn } from './feed.js';
-import { search } from '../claude.js';
 const now = Date.parse('2026-12-27');
 const wine = (o, r) => ({ id: C.uid(), type: 'Red', bottles: [], tastings: [{ date: '2026-01-01', rating: r }], ...o });
 const story = (title, o = {}) => ({ title, url: `https://a.com/${encodeURIComponent(title)}`, source: 'A', date: '2026-12-20', pick: true, ...C.tagsOf(title), ...o });
@@ -52,16 +51,3 @@ test('merging keeps earlier stories, drops old ones and repeats', () => {
   assert.equal(merge([], [...Array(60)].map((_, i) => story('S' + i)), now).length, 40);
 });
 test('the published feed is well formed', () => { const d = JSON.parse(readFileSync(new URL('../feed.json', import.meta.url), 'utf8')); assert.ok(d.items.length); assert.equal(C.readFeed(d.items).length, d.items.length); const csp = readFileSync(new URL('../index.html', import.meta.url), 'utf8').match(/img-src ([^;]+)/)[1]; for (const x of d.items) assert.ok(x.img && csp.includes(new URL(x.img).origin), x.img); });
-
-test('a paused web search is resumed with the same blocks', async () => {
-  const sse = l => new Response(new ReadableStream({ start(c) { const b = new TextEncoder().encode(l.map(e => `event: ${e.type}\ndata: ${JSON.stringify(e)}\n\n`).join('')); for (let i = 0; i < b.length; i += 7) c.enqueue(b.slice(i, i + 7)); c.close(); } }));
-  const block = (index, content_block, ...deltas) => [{ type: 'content_block_start', index, content_block }, ...deltas.map(delta => ({ type: 'content_block_delta', index, delta })), { type: 'content_block_stop', index }], end = r => ({ type: 'message_delta', delta: { stop_reason: r } });
-  const found = { type: 'web_search_tool_result', tool_use_id: 's1', content: [{ type: 'web_search_result', url: 'https://a.com/x', encrypted_content: 'zz' }] };
-  const sent = [], replies = [[...block(0, { type: 'thinking', thinking: '', signature: '' }, { type: 'signature_delta', signature: 'sig' }), ...block(1, { type: 'server_tool_use', id: 's1', name: 'web_search', input: {} }, { type: 'input_json_delta', partial_json: '{"query":' }, { type: 'input_json_delta', partial_json: '"rosé"}' }), ...block(2, found), end('pause_turn')], [...block(0, { type: 'text', text: '' }, { type: 'text_delta', text: '{"wines":' }, { type: 'text_delta', text: '[]}' }), end('end_turn')]];
-  const real = globalThis.fetch; globalThis.fetch = async (_, o) => { sent.push(JSON.parse(o.body)); return sse(replies.shift()); };
-  try {
-    const { text, urls } = await search({ prompt: 'hi' }); assert.equal(text, '{"wines":[]}'); assert.deepEqual([...urls], ['https://a.com/x']);
-    assert.deepEqual(sent[1].messages[1].content, [{ type: 'thinking', thinking: '', signature: 'sig' }, { type: 'server_tool_use', id: 's1', name: 'web_search', input: { query: 'rosé' } }, found]);
-    globalThis.fetch = async () => sse([{ type: 'error', error: { type: 'overloaded_error', message: 'x' } }]); await assert.rejects(search({ prompt: 'hi' }), /busy/);
-  } finally { globalThis.fetch = real; }
-});

@@ -32,6 +32,7 @@ test('every tab has a full-bleed scene, an icon that moves, and a picture that e
 });
 test('glass falls back to solid for reduced transparency and more contrast', () => { for (const q of ['prefers-reduced-transparency:reduce', 'prefers-contrast:more']) assert.match(css, new RegExp(`${q}\\)\\{:root\\{[^}]*--g2:var\\(--card\\)[^}]*--glow:0`)); });
 test('the cellar palette is used as given', () => { for (const v of ['--accent:#650320', '--on-accent:#fff7df', '--gold:#e6ac08', '--bg:#fbf7f1', '--card:#ffffff', '--txt:#302127', '--dim:#715f63', '--good:#285940', '--warn:#845400']) assert.ok(css.includes(v), v); });
+test('no API key and no calls to Claude', () => { for (const x of [app, readFileSync(new URL('../index.html', import.meta.url), 'utf8')]) assert.ok(!/api\.anthropic|sk-ant|getKey|Connect Claude/.test(x)); });
 test('wines are only added by scanning', () => assert.ok(!/data-a="form"|'form'|Add a wine/.test(app)));
 test('no styling hides in the app code', () => assert.ok(!/style="/.test(app)));
 test('text contrast is at least 4.5:1 in light and dark', () => {

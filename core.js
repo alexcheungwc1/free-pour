@@ -50,6 +50,9 @@ export const paid = w => (w.bottles || []).reduce((s, b) => s + (+b.qty || 0) * 
 export const worth = w => (w.bottles || []).reduce((s, b) => s + (+b.qty || 0) * (+b.price || +w.price || 0), 0);
 export const priceOf = w => (w.bottles || []).find(b => b.price)?.price ?? w.price ?? null;
 export const rating = w => { const r = (w.tastings || []).map(t => t.rating).filter(Boolean); return r.length ? r.reduce((a, b) => a + b, 0) / r.length : null; };
+// Tried means you logged a tasting, whether or not you own a bottle.
+export const tried = w => (w.tastings || []).length > 0;
+const latest = w => (w.tastings || []).map(t => String(t.date || '')).sort().at(-1) || '';
 export function status(w, year = new Date().getFullYear()) {
   const { from: a, to: b } = w;
   if (a && year < a) return ['hold', `Hold until ${a}`];
@@ -166,11 +169,11 @@ export function search(all, f, year) {
     if (f.location && !(w.bottles || []).some(b => low(b.location) === low(f.location))) return false;
     if (f.list && !split(w.lists).some(l => low(l) === low(f.list))) return false;
     if (f.max && !(priceOf(w) != null && priceOf(w) <= +f.max)) return false;
-    if (f.show === 'wish') return !!w.wish; if (f.show === 'fav') return !!w.fav; if (f.show === 'stock') return qty(w) > 0;
+    if (f.show === 'wish') return !!w.wish; if (f.show === 'fav') return !!w.fav; if (f.show === 'stock') return qty(w) > 0; if (f.show === 'tried') return tried(w);
     if (f.show === 'soon') return qty(w) > 0 && ['soon', 'past'].includes(status(w, year)[0]);
     return !f.show || qty(w) > 0 && status(w, year)[0] === f.show;
   });
-  const by = { name: (a, b) => title(a).localeCompare(title(b)), window: (a, b) => (a.to || 9999) - (b.to || 9999), rating: (a, b) => (rating(b) || 0) - (rating(a) || 0), match: (a, b) => (match(b, all) || 0) - (match(a, all) || 0), price: (a, b) => (priceOf(b) || 0) - (priceOf(a) || 0), added: (a, b) => (b.added || 0) - (a.added || 0) }[f.sort || 'name'];
+  const by = { name: (a, b) => title(a).localeCompare(title(b)), window: (a, b) => (a.to || 9999) - (b.to || 9999), rating: (a, b) => (rating(b) || 0) - (rating(a) || 0) || !!b.fav - !!a.fav || latest(b).localeCompare(latest(a)), match: (a, b) => (match(b, all) || 0) - (match(a, all) || 0), price: (a, b) => (priceOf(b) || 0) - (priceOf(a) || 0), added: (a, b) => (b.added || 0) - (a.added || 0) }[f.sort || 'name'];
   return list.sort((a, b) => by(a, b) || title(a).localeCompare(title(b)));
 }
 
@@ -259,11 +262,21 @@ export function rankFeed(items, all, now = Date.now(), flavors = []) {
 
 // ---------- what Claude sends back ----------
 const FIELDS = { producer: 's', name: 's', vintage: 'n', type: 's', country: 's', region: 's', grapes: 's', abv: 'n', from: 'n', to: 'n', body: 'n', tannin: 'n', acid: 'n', sweet: 'n', price: 'n', pairings: 's', taste: 's', notes: 's', why: 's', listed: 's' };
-export const SCHEMA = { type: 'object', additionalProperties: false, required: ['wines'], properties: { wines: { type: 'array', items: { type: 'object', additionalProperties: false, required: Object.keys(FIELDS), properties: Object.fromEntries(Object.entries(FIELDS).map(([k, t]) => [k, k === 'type' ? { type: 'string', enum: TYPES } : { type: t === 's' ? 'string' : 'number' }])) } } } };
 // Accepts JSON with or without text around it. Zero and blank mean unknown. Anything out of range is dropped.
+// Every complete {...} in a text that is valid JSON.
+function blocks(t) {
+  const out = []; let depth = 0, from = 0, quoted = false;
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i]; if (quoted) { if (c === '\\') i++; else if (c === '"') quoted = false; continue; }
+    if (c === '"' && depth) quoted = true; else if (c === '{') { if (!depth++) from = i; } else if (c === '}' && depth && !--depth) try { out.push(JSON.parse(t.slice(from, i + 1))); } catch { /* not JSON */ }
+  }
+  return out;
+}
 export function readWines(text) {
   let d; const t = String(text).replace(/[“”]/g, '"');
   for (const s of [String(text), t]) { for (const [a, b] of [['{', '}'], ['[', ']']]) { if (d) break; const i = s.indexOf(a), j = s.lastIndexOf(b); if (i >= 0 && j > i) try { d = JSON.parse(s.slice(i, j + 1)); } catch { /* try the next shape */ } } }
+  // Claude sometimes answers with one block per wine, so gather them all.
+  if (!d) { const l = blocks(t).flatMap(x => Array.isArray(x.wines) ? x.wines : x.name || x.producer ? [x] : []); if (l.length) d = l; }
   const list = Array.isArray(d) ? d : Array.isArray(d?.wines) ? d.wines : d && (d.name || d.producer) ? [d] : null; if (!list) return null;
   const year = new Date().getFullYear(), ok = { vintage: [1800, year + 1], from: [1800, 2200], to: [1800, 2200], abv: [3, 25], price: [1, 1e6] };
   return list.filter(x => x && typeof x === 'object').slice(0, 20).map(x => {

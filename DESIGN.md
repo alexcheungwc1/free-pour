@@ -42,7 +42,7 @@ Each wine type has a color mark. The type is also written out, so color is never
 On a wine in the Cellar list, right deletes (after confirming) and left stars. Both are also buttons on the wine. Everywhere else a sideways swipe changes tabs.
 
 ## Adding wine
-A photo is the only way to add one wine. The scan shows what it read, and one tap adds it. There is no blank form; "Correct details" exists only to fix a wrong fact.
+Claude reading a photo is the only way to add one wine. Scan opens Claude at once with the question ready, and waits for the answer. The result shows what was read, then asks where it goes: tried, cellar or wishlist. Tried comes first, because the app is a record of taste before it is an inventory. There is no blank form; "Correct details" exists only to fix a wrong fact.
 
 ## Feed
 Bottles, not headlines. The photo leads and the whole card opens the article. Photos load from the site that took them.

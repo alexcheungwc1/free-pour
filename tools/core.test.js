@@ -75,5 +75,16 @@ test('search, filters and notes', () => {
 test('value uses the price paid, then the market estimate; expected taste survives CSV and a scan', () => {
   assert.equal(C.worth({ price: 30, bottles: [{ qty: 2, price: 10 }, { qty: 1 }] }), 50);
   assert.equal(C.fromCSV(C.toCSV([{ name: 'A', type: 'Red', taste: 'Plum', bottles: [], tastings: [] }])).wines[0].taste, 'Plum');
-  assert.equal(C.readWines('{"wines":[{"name":"A","taste":"Plum"}]}')[0].taste, 'Plum'); assert.ok(C.SCHEMA.properties.wines.items.required.includes('taste'));
+  assert.equal(C.readWines('{"wines":[{"name":"A","taste":"Plum"}]}')[0].taste, 'Plum');
+});
+test('an answer with one block per wine keeps every wine', () => {
+  const b = n => '**Photo**\n```json\n{"wines":[{"producer":"Donum","name":"' + n + '","notes":"A {brace} and a \\"quote\\"."}]}\n```\n';
+  assert.deepEqual(C.readWines('Two "wines":\n' + b('Home Ranch') + b('Anderson Valley')).map(w => w.name), ['Home Ranch', 'Anderson Valley']);
+  assert.equal(C.readWines('Sorry, I cannot read {that}.'), null);
+});
+test('tried wines are kept apart from the cellar and ranked by rating, then star, then date', () => {
+  const w = (name, rating, date, o) => ({ name, type: 'Red', bottles: [], tastings: rating === undefined ? [] : [{ rating, date }], ...o }), own = { bottles: [{ qty: 1 }] };
+  const l = [w('Low', 2, '2026-01-01'), w('Old', 4, '2026-01-01'), w('New', 4, '2026-02-01'), w('Star', 4, '2025-01-01', { fav: true }), w('Owned', undefined, '', own), w('Both', 5, '2026-01-01', own), w('Unrated', null, '2026-03-01')];
+  assert.deepEqual(C.search(l, { show: 'tried', sort: 'rating' }).map(x => x.name), ['Both', 'Star', 'New', 'Old', 'Low', 'Unrated']);
+  assert.deepEqual(C.search(l, { show: 'stock' }).map(x => x.name), ['Both', 'Owned']);
 });

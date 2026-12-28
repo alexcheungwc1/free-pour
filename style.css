@@ -293,8 +293,6 @@ progress::-moz-progress-bar{background:var(--accent)}
 .st{font-style:normal;color:var(--gold)}
 #stars{display:grid;gap:var(--s1);text-align:center}
 .me-says{background:var(--fill)}
-.spin{width:32px;height:32px;margin:0 auto;border-radius:var(--r-full);border:4px solid var(--line);border-top-color:var(--accent);animation:spin 1s linear infinite}
-@keyframes spin{to{transform:rotate(1turn)}}
 
 @media (min-width:600px){
   :root{--margin:var(--s6)}
@@ -318,3 +316,4 @@ progress::-moz-progress-bar{background:var(--accent)}
   .tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){*,::before,::after{transition:none!important;animation:none!important}}
+.rank{min-width:var(--s2);color:var(--dim)}
