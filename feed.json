@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:26:15.773Z",
+ "updated": "2026-12-28T21:34:50.804Z",
  "read": [
   "https://vinepair.com/articles/igp-mediterranee/",
   "https://vinepair.com/articles/wa-somms-underrated-champagne-2026/",
@@ -33,6 +33,7 @@
   "https://www.decanter.com/wine/ever-wondered-how-to-visit-a-wine-region-in-a-ferrari-heres-the-answer/",
   "https://www.decanter.com/wine/greece/retsina-revisited-the-new-wave-of-greeces-pine-resin-infused-wine/",
   "https://www.decanter.com/wine/italy/the-accidental-archive-inside-italys-old-vine-revival/",
+  "https://www.decanter.com/wine/languedoc-roussillon/gerard-bertrand-handing-over-the-reins-to-the-next-generation/",
   "https://www.decanter.com/wine/loire-valley/experts-choice-18-indulgent-sweet-wines-from-the-loire/",
   "https://www.decanter.com/wine/mendoza/andrew-jefford-i-urge-you-to-explore-ucos-most-ambitious-wines/",
   "https://www.decanter.com/wine/napa-valley/visiting-napa-valley-the-top-places-to-dine-stay-sip-and-socialise-in-your-30s/",
@@ -41,9 +42,11 @@
   "https://www.decanter.com/wine/provence/chateau-simone-a-rare-visit-to-provences-most-secretive-wine-estate/",
   "https://www.decanter.com/wine/rhone/can-whites-and-roses-shine-in-rhones-2025-heatwave-year/",
   "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
+  "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
   "https://www.decanter.com/wine/rhone/rhone-2025-vintage-score-tables/",
   "https://www.decanter.com/wine/sparkling-wine/under-30s-wine-trade-sips-isobel-26/",
   "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
+  "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
   "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
   "https://www.decanter.com/wine/veneto/this-small-italian-region-is-using-a-native-grape-to-make-thrillingly-original-sparkling-wines/",
   "https://www.decanter.com/wine/wine-travel/dream-destination-seeleiten-lake-spa-hotel-in-south-tyrol-italy/",
@@ -53,6 +56,424 @@
   "https://www.reversewinesnob.com/trader-joes-the-originals-cab-sauv/"
  ],
  "items": [
+  {
+   "title": "Campo Alla Sughera Arnione",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/campo-alla-sughera-arnione-6b2264b6cdac6.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Blackberry",
+    "Dried herbs",
+    "Crisp",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Cave de Tain Les Hauts d'Eole",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/cave-de-tain-les-hauts-deole-6b214288d914f.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Pear",
+    "Mineral",
+    "Apricot",
+    "Full-bodied",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Domaine Belle",
+   "vintage": 2016,
+   "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/domaine-belle-6b21412843633.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Smoke",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Domaine Christelle Betton Circé",
+   "vintage": 2024,
+   "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/domaine-christelle-betton-circe-6b214223f2218.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Full-bodied",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Domaine du Murinais Cuvée Domaine",
+   "vintage": 2024,
+   "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/domaine-du-murinais-cuvee-domaine-6b214243a6770.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Honey",
+    "Flowers",
+    "Light",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Domaine Emmanuel Darnaud",
+   "vintage": 2021,
+   "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/domaine-emmanuel-darnaud-6b2141e0c6905.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Honey",
+    "Mineral",
+    "Long finish"
+   ]
+  },
+  {
+   "title": "Domaine JL Chave",
+   "vintage": 2013,
+   "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/domaine-jl-chave-6b21420519d89.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Pear",
+    "Flowers",
+    "Full-bodied"
+   ]
+  },
+  {
+   "title": "Domaine Laurent Fayolle Les Pontaix",
+   "vintage": 2024,
+   "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/domaine-laurent-fayolle-les-pontaix-6b2142aae841f.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Vanilla"
+   ]
+  },
+  {
+   "title": "Donna Olimpia 1898 Millepassi",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/donna-olimpia-1898-millepassi-6b2265bc6b7f1.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Giorgio Meletti Cavallari Impronte",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/giorgio-meletti-cavallari-impronte-6b2264d55306e.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Blackberry",
+    "Flowers",
+    "Crisp",
+    "Firm tannin"
+   ]
+  },
+  {
+   "title": "Grattamacco Superiore",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/grattamacco-6b226536063a2.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "Le Macchiole Scrio",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/le-macchiole-scrio-6b2265f14a4ad.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
+  {
+   "title": "M Chapoutier L’Ermite",
+   "vintage": 2020,
+   "url": "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/m-chapoutier-lermite-6b214263534ef.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Rhône",
+    "France"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Flowers",
+    "Light"
+   ]
+  },
+  {
+   "title": "Michele Satta Marianova",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/michele-satta-marianova-6b22651317962.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Blackberry",
+    "Raspberry",
+    "Black pepper"
+   ]
+  },
+  {
+   "title": "Ornellaia Bolgheri Superiore",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/ornellaia-bolgheri-superiore-tuscany-italy-2023-6989aa078873d.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Violet",
+    "Full-bodied"
+   ]
+  },
+  {
+   "title": "Tenuta Campo al Mare Baia al Vento",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/tenuta-campo-al-mare-baia-al-vento-6b2264f3d7d05.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Full-bodied",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Tenuta Meraviglia Maestro di Cava",
+   "vintage": 2021,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/tenuta-meraviglia-maestro-di-cava-6b2265a1635bd.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Chocolate",
+    "Dried herbs"
+   ]
+  },
+  {
+   "title": "Tenuta San Guido Sassicaia",
+   "vintage": 2023,
+   "url": "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/tenuta-san-guido-sassicaia-bolgheri-sassicaia-2023-6989a9a550e76.jpeg",
+   "source": "Decanter",
+   "date": "2026-12-28",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Cabernet Sauvignon"
+   ],
+   "places": [
+    "Tuscany",
+    "Italy"
+   ],
+   "types": [
+    "Red"
+   ],
+   "notes": []
+  },
   {
    "title": "Amalaya Malbec",
    "url": "https://wineanorak.com/2026/12/27/bodega-colome-a-leading-producer-from-the-remarkable-high-altitude-salta-region-in-argentina/",
@@ -1391,400 +1812,6 @@
     "Peach",
     "Light",
     "Crisp"
-   ]
-  },
-  {
-   "title": "Bollinger PN AYC21",
-   "url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Champagne",
-    "France"
-   ],
-   "types": [
-    "Sparkling"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/30424-nm-c-6af6edfa06763-6b1fffb7e3ff9.png",
-   "vintage": null,
-   "price": null,
-   "notes": []
-  },
-  {
-   "title": "Borgo Savaian Pinot Grigio",
-   "url": "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [
-    "Pinot Gris"
-   ],
-   "places": [
-    "Italy"
-   ],
-   "types": [
-    "White"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/borgo-savaian-pinot-grigio-collio-friuli-venezia-giulia-italy-2025-6b1be78d6192c.jpeg",
-   "vintage": 2025,
-   "price": null,
-   "notes": [
-    "Pear",
-    "Crisp"
-   ]
-  },
-  {
-   "title": "Castello di Spessa Joy Pinot Grigio",
-   "url": "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [
-    "Pinot Gris"
-   ],
-   "places": [
-    "Italy"
-   ],
-   "types": [
-    "White"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/castello-di-spessa-joy-pinot-grigio-collio-friuli-venezia-giulia-italy-2023-6b1be54f13f0f.jpeg",
-   "vintage": 2023,
-   "price": null,
-   "notes": [
-    "Pear",
-    "Peach",
-    "Crisp",
-    "Complex"
-   ]
-  },
-  {
-   "title": "Charles Heidsieck Blanc de Blancs",
-   "url": "https://www.decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Champagne",
-    "France"
-   ],
-   "types": [
-    "Sparkling"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/charles-heidsieck-blanc-de-blancs-nv-6565bbe655364-6b1ffd40b6cb4.png",
-   "vintage": null,
-   "price": null,
-   "notes": [
-    "Brioche"
-   ]
-  },
-  {
-   "title": "Château Calon Ségur",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-calon-segur-6b1fc1ee77b26.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": []
-  },
-  {
-   "title": "Château Cos d'Estournel",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-cos-destournel-6b1fd21a11371.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": []
-  },
-  {
-   "title": "Château Duhart-Milon",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-duhart-milon-6b1fbdef15a0d.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": [
-    "Red cherry",
-    "Blackberry",
-    "Blackcurrant",
-    "Violet",
-    "Cedar"
-   ]
-  },
-  {
-   "title": "Château Grand-Puy Ducasse",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-grand-puy-ducasse-6b1fc0c672e2a.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": []
-  },
-  {
-   "title": "Château Grand-Puy-Lacoste",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-grand-puy-lacoste-6b1fd2581921e.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": [
-    "Red cherry",
-    "Blackcurrant",
-    "Tobacco",
-    "Earth",
-    "Chocolate"
-   ]
-  },
-  {
-   "title": "Château Haut-Bages Libéral",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-haut-bages-liberal-6b1fbdb5de3b1.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": []
-  },
-  {
-   "title": "Château Haut-Batailley",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-haut-batailley-6b1fd34b5d069.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": [
-    "Red cherry",
-    "Blackcurrant",
-    "Vanilla",
-    "Cedar",
-    "Chocolate"
-   ]
-  },
-  {
-   "title": "Château La Nerthe Cuvée des Cadettes",
-   "url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Rhône"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/nerthe-cadettes-cndp-5a26df70db254.jpeg",
-   "vintage": 2016,
-   "price": null,
-   "notes": [
-    "Strawberry",
-    "Black pepper",
-    "Smooth",
-    "Long finish"
-   ]
-  },
-  {
-   "title": "Château Lagrange",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-lagrange-6b1fd36aa1210.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": [
-    "Red cherry",
-    "Blackberry",
-    "Violet",
-    "Vanilla",
-    "Tobacco"
-   ]
-  },
-  {
-   "title": "Château Léoville Barton",
-   "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/dec329leoville-bartonbottle-6b23e9b5e6f83.jpeg",
-   "vintage": 2000,
-   "price": null,
-   "notes": [
-    "Blackberry",
-    "Cedar",
-    "Full-bodied"
-   ]
-  },
-  {
-   "title": "Château Léoville-Barton",
-   "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chteau-loville-barton-68498089af0ef.jpeg",
-   "vintage": 2016,
-   "price": null,
-   "notes": [
-    "Blackberry",
-    "Blackcurrant",
-    "Cedar",
-    "Tobacco"
-   ]
-  },
-  {
-   "title": "Château Pichon Longueville Comtesse de Lalande",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chateau-pichon-longueville-comtesse-de-lalande-6b1fc20f974e8.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": []
-  },
-  {
-   "title": "Château Rauzan-Ségla",
-   "url": "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Bordeaux",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/chteau-rauzan-sgla-margaux-2me-cru-class-bordeaux-2020-609eaae0dd990.jpeg",
-   "vintage": 2020,
-   "price": null,
-   "notes": []
-  },
-  {
-   "title": "Château Rayas",
-   "url": "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
-   "source": "Decanter",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [],
-   "places": [
-    "Rhône",
-    "France"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/rayas-675c20668a99a.jpeg",
-   "vintage": 2012,
-   "price": null,
-   "notes": [
-    "Smoke",
-    "Full-bodied"
    ]
   },
   {
