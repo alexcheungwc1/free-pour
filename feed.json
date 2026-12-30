@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-29T18:55:47.618Z",
+ "updated": "2026-12-30T23:11:34.171Z",
  "read": [
   "https://vinepair.com/articles/igp-mediterranee/",
   "https://vinepair.com/articles/next-generation-champagne-winemakers/",
   "https://vinepair.com/articles/wa-somms-underrated-champagne-2026/",
   "https://vinepair.com/articles/wa-wine-pros-best-cheap-champagne-2026/",
+  "https://vinepair.com/articles/who-is-brut-nature-champagne-for/",
   "https://vinepair.com/buy-this-booze/best-champagne-2026/",
   "https://vinepair.com/buy-this-booze/best-champagnes-for-gifting-2026/",
   "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
@@ -21,6 +22,7 @@
   "https://wineanorak.com/2026/12/27/bodega-colome-a-leading-producer-from-the-remarkable-high-altitude-salta-region-in-argentina/",
   "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
   "https://wineanorak.com/2026/12/29/vinho-verde-mini-study-five-wines-illustrating-the-diversity-and-potential-of-this-important-portuguese-wine-region/",
+  "https://wineanorak.com/2026/12/30/highlights-rolly-gassman-pinot-gris-vendange-tardive-1996-alsace/",
   "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/",
   "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
   "https://www.decanter.com/wine/burgundy/burgundy-2025-preview-what-to-expect-from-this-hopeful-vintage/",
@@ -62,13 +64,36 @@
  ],
  "items": [
   {
+   "title": "Rolly Gassman Pinot Gris Vendange Tardive",
+   "vintage": 1996,
+   "url": "https://wineanorak.com/2026/12/30/highlights-rolly-gassman-pinot-gris-vendange-tardive-1996-alsace/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/gassman1-2-1024x575.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-30",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Pinot Gris"
+   ],
+   "places": [
+    "Alsace"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Black pepper",
+    "Lime",
+    "Green apple",
+    "Apricot",
+    "Full-bodied"
+   ]
+  },
+  {
    "title": "Bellingham Basket Press Syrah",
-   "vintage": 2024,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham3-2.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Syrah"
@@ -79,6 +104,9 @@
    "types": [
     "Red"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham3-2.jpg",
+   "vintage": 2024,
+   "price": null,
    "notes": [
     "Black pepper",
     "Rich",
@@ -87,18 +115,18 @@
   },
   {
    "title": "Bellingham Bush Vine Pinotage",
-   "vintage": 2023,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham4-2.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham4-2.jpg",
+   "vintage": 2023,
+   "price": null,
    "notes": [
     "Black pepper",
     "Smooth",
@@ -108,12 +136,9 @@
   },
   {
    "title": "Bellingham Chardonnay",
-   "vintage": 2021,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham4.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Chardonnay"
@@ -124,24 +149,27 @@
    "types": [
     "White"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham4.jpg",
+   "vintage": 2021,
+   "price": null,
    "notes": [
     "Lemon"
    ]
   },
   {
    "title": "Bellingham Freda",
-   "vintage": 2023,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham2-2.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham2-2.jpg",
+   "vintage": 2023,
+   "price": null,
    "notes": [
     "Lemon",
     "Pear",
@@ -152,18 +180,18 @@
   },
   {
    "title": "Bellingham Pinotage",
-   "vintage": 2020,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham5.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham5.jpg",
+   "vintage": 2020,
+   "price": null,
    "notes": [
     "Red cherry",
     "Plum",
@@ -172,12 +200,9 @@
   },
   {
    "title": "Bellingham Sauvignon Blanc",
-   "vintage": 2019,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham10.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Sauvignon Blanc"
@@ -188,6 +213,9 @@
    "types": [
     "White"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham10.jpg",
+   "vintage": 2019,
+   "price": null,
    "notes": [
     "Tropical fruit",
     "Mineral"
@@ -195,12 +223,9 @@
   },
   {
    "title": "Bellingham The Bernard Series Basket Press Syrah",
-   "vintage": 2020,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham7.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Syrah"
@@ -211,6 +236,9 @@
    "types": [
     "Red"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham7.jpg",
+   "vintage": 2020,
+   "price": null,
    "notes": [
     "Red cherry",
     "Blackcurrant",
@@ -221,12 +249,9 @@
   },
   {
    "title": "Bellingham The Bernard Series Old Vine Chenin Blanc",
-   "vintage": 2025,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham1-2.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Chenin Blanc"
@@ -237,6 +262,9 @@
    "types": [
     "White"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham1-2.jpg",
+   "vintage": 2025,
+   "price": null,
    "notes": [
     "Vanilla",
     "Pear",
@@ -246,18 +274,18 @@
   },
   {
    "title": "Bellingham The Founder Series Pod",
-   "vintage": 2020,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham9.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham9.jpg",
+   "vintage": 2020,
+   "price": null,
    "notes": [
     "Red cherry",
     "Black pepper",
@@ -268,12 +296,9 @@
   },
   {
    "title": "Bellingham The Pod",
-   "vintage": 2023,
    "url": "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
-   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham5-2.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Syrah"
@@ -284,6 +309,9 @@
    "types": [
     "Red"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2024/02/bellingham5-2.jpg",
+   "vintage": 2023,
+   "price": null,
    "notes": [
     "Blackberry",
     "Plum",
@@ -292,12 +320,9 @@
   },
   {
    "title": "Black Box Buttery Chardonnay",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/black-box-buttery-chardonnay-500ml-6b32c71a216ee.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Chardonnay"
@@ -308,6 +333,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/black-box-buttery-chardonnay-500ml-6b32c71a216ee.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Vanilla",
     "Green apple",
@@ -318,12 +346,9 @@
   },
   {
    "title": "Black Box Pinot Grigio",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/black-box-pinot-grigio-500ml-6b32c8feef3e5.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Pinot Gris"
@@ -334,6 +359,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/black-box-pinot-grigio-500ml-6b32c8feef3e5.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Lemon",
     "Peach",
@@ -344,12 +372,9 @@
   },
   {
    "title": "Black Box Sauvignon Blanc",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/black-box-sauvignon-blanc-package-6b3318294aff7.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Sauvignon Blanc"
@@ -360,6 +385,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/black-box-sauvignon-blanc-package-6b3318294aff7.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Tropical fruit",
     "Grass"
@@ -367,12 +395,9 @@
   },
   {
    "title": "Bota Box Chardonnay",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/bota-box-mini-chardonnay-6b32c828ac0f1.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Chardonnay"
@@ -381,6 +406,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/bota-box-mini-chardonnay-6b32c828ac0f1.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Vanilla",
     "Lemon",
@@ -391,12 +419,9 @@
   },
   {
    "title": "Bota Box Dry Rosé",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/bota-mini-dry-rose-resized-220x770-6b336d23bf018.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
@@ -405,18 +430,18 @@
    "types": [
     "Rosé"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/bota-mini-dry-rose-resized-220x770-6b336d23bf018.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Crisp"
    ]
   },
   {
    "title": "Bota Box Pinot Grigio",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/bota-box-mini-pinot-grigio-6b32c9ebd4ee2.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Pinot Gris"
@@ -425,6 +450,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/bota-box-mini-pinot-grigio-6b32c9ebd4ee2.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Lemon",
     "Grapefruit",
@@ -435,12 +463,9 @@
   },
   {
    "title": "Bota Box Sauvignon Blanc",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/bota-box-mini-sauvignon-blanc-6b32cae77e751.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Sauvignon Blanc"
@@ -451,6 +476,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/bota-box-mini-sauvignon-blanc-6b32cae77e751.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Lemon",
     "Grapefruit",
@@ -459,18 +487,18 @@
   },
   {
    "title": "Campo Viejo Gran Reserva Rioja",
-   "vintage": 2018,
    "url": "https://www.reversewinesnob.com/campo-viejo-gran-reserva-rioja-review/",
-   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/campo-viejo-rioja-gran-reserva-2018.jpg",
    "source": "Reverse Wine Snob",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "Rioja"
    ],
    "types": [],
+   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/campo-viejo-rioja-gran-reserva-2018.jpg",
+   "vintage": 2018,
+   "price": null,
    "notes": [
     "Vanilla",
     "Earth"
@@ -478,30 +506,27 @@
   },
   {
    "title": "Graça da Pedra by Quinta da Pedra Alvarinho",
-   "vintage": 2023,
    "url": "https://wineanorak.com/2026/12/29/vinho-verde-mini-study-five-wines-illustrating-the-diversity-and-potential-of-this-important-portuguese-wine-region/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde3.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "Portugal"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde3.jpg",
+   "vintage": 2023,
+   "price": null,
    "notes": [
     "Apricot"
    ]
   },
   {
    "title": "Kirkland Signature Pinot Grigio",
-   "vintage": 2025,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/kirkland-vintage-2025-pinot-grigio-box-6b331f632b375.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Pinot Gris"
@@ -512,6 +537,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/kirkland-vintage-2025-pinot-grigio-box-6b331f632b375.png",
+   "vintage": 2025,
+   "price": null,
    "notes": [
     "Green apple",
     "Honey"
@@ -519,12 +547,9 @@
   },
   {
    "title": "Nighthawk by Bota Vibrant Sauvignon Blanc",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/nighthawk-bota-vibrant-sauvignon-blanc-box-6b33162a5d620.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Sauvignon Blanc"
@@ -533,6 +558,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/nighthawk-bota-vibrant-sauvignon-blanc-box-6b33162a5d620.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Lemon",
     "Green apple",
@@ -542,18 +570,18 @@
   },
   {
    "title": "Quinta da Lixa Único 360 Private Collection",
-   "vintage": 2018,
    "url": "https://wineanorak.com/2026/12/29/vinho-verde-mini-study-five-wines-illustrating-the-diversity-and-potential-of-this-important-portuguese-wine-region/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde4.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "Portugal"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde4.jpg",
+   "vintage": 2018,
+   "price": null,
    "notes": [
     "Mineral",
     "Crisp",
@@ -562,18 +590,18 @@
   },
   {
    "title": "Quinta do Ameal Reserva Loureiro",
-   "vintage": 2023,
    "url": "https://wineanorak.com/2026/12/29/vinho-verde-mini-study-five-wines-illustrating-the-diversity-and-potential-of-this-important-portuguese-wine-region/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde2.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "Portugal"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde2.jpg",
+   "vintage": 2023,
+   "price": null,
    "notes": [
     "Black pepper",
     "Lemon",
@@ -584,18 +612,18 @@
   },
   {
    "title": "Raza Special Family Collection No 3",
-   "vintage": null,
    "url": "https://wineanorak.com/2026/12/29/vinho-verde-mini-study-five-wines-illustrating-the-diversity-and-potential-of-this-important-portuguese-wine-region/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde6.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "Portugal"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde6.jpg",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Pear",
     "Peach",
@@ -606,18 +634,18 @@
   },
   {
    "title": "Symington Casa de Rosas Alvarinho",
-   "vintage": 2023,
    "url": "https://wineanorak.com/2026/12/29/vinho-verde-mini-study-five-wines-illustrating-the-diversity-and-potential-of-this-important-portuguese-wine-region/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde5.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "Portugal"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/vverde5.jpg",
+   "vintage": 2023,
+   "price": null,
    "notes": [
     "Lemon",
     "Pear",
@@ -627,12 +655,9 @@
   },
   {
    "title": "Trader Joe’s Block ‘67 White Wine Sauvignon Blanc",
-   "vintage": null,
    "url": "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
-   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/trader-joes-block-67-sauvignon-blanc-sideview-6b32cd4ef0891.png",
    "source": "Decanter",
    "date": "2026-12-29",
-   "price": null,
    "pick": true,
    "grapes": [
     "Sauvignon Blanc"
@@ -643,6 +668,9 @@
    "types": [
     "White"
    ],
+   "img": "https://decanter-prod-aws1-timeincuk-net.s3.eu-west-1.amazonaws.com/media/images/trader-joes-block-67-sauvignon-blanc-sideview-6b32cd4ef0891.png",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Dried herbs",
     "Lemon",
@@ -2253,31 +2281,6 @@
     "Raspberry",
     "Mineral",
     "Full-bodied"
-   ]
-  },
-  {
-   "title": "Charteris Wines Chardonnay",
-   "url": "https://wineanorak.com/2026/12/20/charteris-great-wines-from-australias-hunter-valley-and-new-zealands-central-otago/",
-   "source": "Wine Anorak",
-   "date": "2026-12-20",
-   "pick": true,
-   "grapes": [
-    "Chardonnay"
-   ],
-   "places": [
-    "Australia"
-   ],
-   "types": [
-    "White"
-   ],
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/charteris5-1024x683.jpg",
-   "vintage": 2024,
-   "price": null,
-   "notes": [
-    "Vanilla",
-    "Lemon",
-    "Peach",
-    "Crisp"
    ]
   },
   {
