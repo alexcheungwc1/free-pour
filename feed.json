@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-30T23:11:34.171Z",
+ "updated": "2026-12-31T18:52:27.294Z",
  "read": [
+  "https://vinepair.com/articles/ask-a-sommelier-what-is-wine-cradle/",
   "https://vinepair.com/articles/igp-mediterranee/",
   "https://vinepair.com/articles/next-generation-champagne-winemakers/",
   "https://vinepair.com/articles/wa-somms-underrated-champagne-2026/",
@@ -23,6 +24,7 @@
   "https://wineanorak.com/2026/12/29/bellingham-an-important-winery-in-south-africa-spanning-fine-wine-to-lower-priced-offerings/",
   "https://wineanorak.com/2026/12/29/vinho-verde-mini-study-five-wines-illustrating-the-diversity-and-potential-of-this-important-portuguese-wine-region/",
   "https://wineanorak.com/2026/12/30/highlights-rolly-gassman-pinot-gris-vendange-tardive-1996-alsace/",
+  "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
   "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/",
   "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
   "https://www.decanter.com/wine/burgundy/burgundy-2025-preview-what-to-expect-from-this-hopeful-vintage/",
@@ -57,6 +59,7 @@
   "https://www.decanter.com/wine/veneto/this-small-italian-region-is-using-a-native-grape-to-make-thrillingly-original-sparkling-wines/",
   "https://www.decanter.com/wine/wine-travel/dream-destination-seeleiten-lake-spa-hotel-in-south-tyrol-italy/",
   "https://www.reversewinesnob.com/avignonesi-poggetto-di-sopra-nobile-di-montepulciano/",
+  "https://www.reversewinesnob.com/bota-box-brightside-sauvignon-blanc-pinot-grigio/",
   "https://www.reversewinesnob.com/campo-viejo-gran-reserva-rioja-review/",
   "https://www.reversewinesnob.com/piper-sonoma-brut-review/",
   "https://www.reversewinesnob.com/stoller-willamette-valley-pinot-noir/",
@@ -64,13 +67,164 @@
  ],
  "items": [
   {
+   "title": "Alheit Cartology",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292875.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-31",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "South Africa"
+   ],
+   "types": [],
+   "notes": [
+    "Complex"
+   ]
+  },
+  {
+   "title": "Alheit Fire by Night",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292876.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-31",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "South Africa"
+   ],
+   "types": [],
+   "notes": [
+    "Mineral",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Alheit Hemelrand Vine Garden",
+   "vintage": 2025,
+   "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292877.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-31",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chardonnay",
+    "Chenin Blanc"
+   ],
+   "places": [
+    "South Africa"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Mineral"
+   ]
+  },
+  {
+   "title": "Alheit Hereafter Here Chenin Blanc",
+   "vintage": 2023,
+   "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292874.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-31",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Chenin Blanc"
+   ],
+   "places": [
+    "South Africa"
+   ],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Vanilla",
+    "Lemon",
+    "Green apple",
+    "Pear",
+    "Complex"
+   ]
+  },
+  {
+   "title": "Alheit Magnetic North",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
+   "img": "https://wineanorak.com/wp-content/uploads/2025/07/alheit3.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-31",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "South Africa"
+   ],
+   "types": [],
+   "notes": [
+    "Lemon",
+    "Lime",
+    "Mineral",
+    "Crisp",
+    "Rich"
+   ]
+  },
+  {
+   "title": "Alheit Nautical Dawn",
+   "vintage": 2024,
+   "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
+   "img": "https://wineanorak.com/wp-content/uploads/2025/07/alheit2.jpg",
+   "source": "Wine Anorak",
+   "date": "2026-12-31",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "South Africa"
+   ],
+   "types": [],
+   "notes": [
+    "Lemon",
+    "Pear",
+    "Peach",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Bota Box Brightside Sauvignon Blanc Pinot Grigio",
+   "vintage": null,
+   "url": "https://www.reversewinesnob.com/bota-box-brightside-sauvignon-blanc-pinot-grigio/",
+   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/bota-box-brightside-sauvignon-blanc-pinot-grigio.jpg",
+   "source": "Reverse Wine Snob",
+   "date": "2026-12-31",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Sauvignon Blanc",
+    "Pinot Gris"
+   ],
+   "places": [],
+   "types": [
+    "White"
+   ],
+   "notes": [
+    "Lemon",
+    "Peach",
+    "Tropical fruit",
+    "Butter",
+    "Light"
+   ]
+  },
+  {
    "title": "Rolly Gassman Pinot Gris Vendange Tardive",
-   "vintage": 1996,
    "url": "https://wineanorak.com/2026/12/30/highlights-rolly-gassman-pinot-gris-vendange-tardive-1996-alsace/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/gassman1-2-1024x575.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-30",
-   "price": null,
    "pick": true,
    "grapes": [
     "Pinot Gris"
@@ -81,6 +235,9 @@
    "types": [
     "White"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/gassman1-2-1024x575.jpg",
+   "vintage": 1996,
+   "price": null,
    "notes": [
     "Black pepper",
     "Lime",
@@ -2125,162 +2282,6 @@
     "Grapefruit",
     "Pear",
     "Peach"
-   ]
-  },
-  {
-   "title": "Swift Chardonnay",
-   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
-   "source": "Wine Anorak",
-   "date": "2026-12-22",
-   "pick": true,
-   "grapes": [
-    "Chardonnay"
-   ],
-   "places": [
-    "New Zealand"
-   ],
-   "types": [
-    "White"
-   ],
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211354-2-1024x636.jpg",
-   "vintage": 2024,
-   "price": null,
-   "notes": [
-    "Lemon",
-    "Lime",
-    "Grapefruit",
-    "Tropical fruit",
-    "Brioche"
-   ]
-  },
-  {
-   "title": "Villa Maria Keltern Chardonnay",
-   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
-   "source": "Wine Anorak",
-   "date": "2026-12-22",
-   "pick": true,
-   "grapes": [
-    "Chardonnay"
-   ],
-   "places": [
-    "New Zealand"
-   ],
-   "types": [
-    "White"
-   ],
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211359-2-1024x694.jpg",
-   "vintage": 2024,
-   "price": null,
-   "notes": [
-    "Lemon",
-    "Pear",
-    "Peach",
-    "Brioche",
-    "Almond"
-   ]
-  },
-  {
-   "title": "Philine Isabelle Barbera d’Alba",
-   "url": "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
-   "source": "Wine Anorak",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [
-    "Barbera"
-   ],
-   "places": [
-    "Piedmont",
-    "Italy"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/phillineisabelle3-1024x584.jpg",
-   "vintage": 2023,
-   "price": null,
-   "notes": [
-    "Red cherry",
-    "Raspberry",
-    "Crisp",
-    "Firm tannin",
-    "Rich"
-   ]
-  },
-  {
-   "title": "Philine Isabelle Barolo Preda",
-   "url": "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
-   "source": "Wine Anorak",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [
-    "Nebbiolo"
-   ],
-   "places": [
-    "Piedmont",
-    "Italy"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/phillineisabelle5-1024x577.jpg",
-   "vintage": 2021,
-   "price": null,
-   "notes": [
-    "Black pepper",
-    "Mineral",
-    "Rich"
-   ]
-  },
-  {
-   "title": "Philine Isabelle Dolcetto d’Alba",
-   "url": "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
-   "source": "Wine Anorak",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [
-    "Dolcetto"
-   ],
-   "places": [
-    "Piedmont",
-    "Italy"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/phillineisabelle1-1024x577.jpg",
-   "vintage": 2023,
-   "price": null,
-   "notes": [
-    "Red cherry",
-    "Raspberry",
-    "Crisp",
-    "Firm tannin",
-    "Rich"
-   ]
-  },
-  {
-   "title": "Philine Isabelle Langhe Nebbiolo",
-   "url": "https://wineanorak.com/2026/12/21/philine-isabelle-new-piemonte-superstar/",
-   "source": "Wine Anorak",
-   "date": "2026-12-21",
-   "pick": true,
-   "grapes": [
-    "Nebbiolo"
-   ],
-   "places": [
-    "Piedmont",
-    "Italy"
-   ],
-   "types": [
-    "Red"
-   ],
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/phillineisabelle2-1024x577.jpg",
-   "vintage": 2022,
-   "price": null,
-   "notes": [
-    "Raspberry",
-    "Mineral",
-    "Full-bodied"
    ]
   },
   {
