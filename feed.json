@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:52:27.294Z",
+ "updated": "2027-01-01T18:54:53.228Z",
  "read": [
   "https://vinepair.com/articles/ask-a-sommelier-what-is-wine-cradle/",
   "https://vinepair.com/articles/igp-mediterranee/",
@@ -51,12 +51,14 @@
   "https://www.decanter.com/wine/rhone/matt-walls-favourite-bottles-from-a-year-of-surprises/",
   "https://www.decanter.com/wine/rhone/northern-soul-the-white-wines-of-hermitage-and-crozes-hermitage/",
   "https://www.decanter.com/wine/rhone/rhone-2025-vintage-score-tables/",
+  "https://www.decanter.com/wine/sparkling-wine/six-last-minute-us-supermarket-sparkling-wine-picks-for-less-than-usd25/",
   "https://www.decanter.com/wine/sparkling-wine/under-30s-wine-trade-sips-isobel-26/",
   "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
   "https://www.decanter.com/wine/tuscany/bolgheri-moving-on-beyond-its-cabernet-sauvignon-era/",
   "https://www.decanter.com/wine/usa/19-us-box-wines-for-tailgating-and-game-day-watch-parties/",
   "https://www.decanter.com/wine/veneto/collio-pinot-grigio-what-matters-more-terroir-or-winemaking/",
   "https://www.decanter.com/wine/veneto/this-small-italian-region-is-using-a-native-grape-to-make-thrillingly-original-sparkling-wines/",
+  "https://www.decanter.com/wine/wine-travel/decanters-dream-destination-hotel-la-posta-val-dorcia-italy/",
   "https://www.decanter.com/wine/wine-travel/dream-destination-seeleiten-lake-spa-hotel-in-south-tyrol-italy/",
   "https://www.reversewinesnob.com/avignonesi-poggetto-di-sopra-nobile-di-montepulciano/",
   "https://www.reversewinesnob.com/bota-box-brightside-sauvignon-blanc-pinot-grigio/",
@@ -68,36 +70,36 @@
  "items": [
   {
    "title": "Alheit Cartology",
-   "vintage": 2025,
    "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292875.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-31",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292875.jpg",
+   "vintage": 2025,
+   "price": null,
    "notes": [
     "Complex"
    ]
   },
   {
    "title": "Alheit Fire by Night",
-   "vintage": 2025,
    "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292876.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-31",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292876.jpg",
+   "vintage": 2025,
+   "price": null,
    "notes": [
     "Mineral",
     "Crisp"
@@ -105,12 +107,9 @@
   },
   {
    "title": "Alheit Hemelrand Vine Garden",
-   "vintage": 2025,
    "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292877.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-31",
-   "price": null,
    "pick": true,
    "grapes": [
     "Chardonnay",
@@ -122,18 +121,18 @@
    "types": [
     "White"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292877.jpg",
+   "vintage": 2025,
+   "price": null,
    "notes": [
     "Mineral"
    ]
   },
   {
    "title": "Alheit Hereafter Here Chenin Blanc",
-   "vintage": 2023,
    "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292874.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-31",
-   "price": null,
    "pick": true,
    "grapes": [
     "Chenin Blanc"
@@ -144,6 +143,9 @@
    "types": [
     "White"
    ],
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P9292874.jpg",
+   "vintage": 2023,
+   "price": null,
    "notes": [
     "Vanilla",
     "Lemon",
@@ -154,18 +156,18 @@
   },
   {
    "title": "Alheit Magnetic North",
-   "vintage": 2024,
    "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
-   "img": "https://wineanorak.com/wp-content/uploads/2025/07/alheit3.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-31",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2025/07/alheit3.jpg",
+   "vintage": 2024,
+   "price": null,
    "notes": [
     "Lemon",
     "Lime",
@@ -176,18 +178,18 @@
   },
   {
    "title": "Alheit Nautical Dawn",
-   "vintage": 2024,
    "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
-   "img": "https://wineanorak.com/wp-content/uploads/2025/07/alheit2.jpg",
    "source": "Wine Anorak",
    "date": "2026-12-31",
-   "price": null,
    "pick": true,
    "grapes": [],
    "places": [
     "South Africa"
    ],
    "types": [],
+   "img": "https://wineanorak.com/wp-content/uploads/2025/07/alheit2.jpg",
+   "vintage": 2024,
+   "price": null,
    "notes": [
     "Lemon",
     "Pear",
@@ -197,12 +199,9 @@
   },
   {
    "title": "Bota Box Brightside Sauvignon Blanc Pinot Grigio",
-   "vintage": null,
    "url": "https://www.reversewinesnob.com/bota-box-brightside-sauvignon-blanc-pinot-grigio/",
-   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/bota-box-brightside-sauvignon-blanc-pinot-grigio.jpg",
    "source": "Reverse Wine Snob",
    "date": "2026-12-31",
-   "price": null,
    "pick": true,
    "grapes": [
     "Sauvignon Blanc",
@@ -212,6 +211,9 @@
    "types": [
     "White"
    ],
+   "img": "https://www.reversewinesnob.com/wp-content/uploads/2026/12/bota-box-brightside-sauvignon-blanc-pinot-grigio.jpg",
+   "vintage": null,
+   "price": null,
    "notes": [
     "Lemon",
     "Peach",
