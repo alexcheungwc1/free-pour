@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:54:53.228Z",
+ "updated": "2027-01-02T17:27:29.513Z",
  "read": [
   "https://vinepair.com/articles/ask-a-sommelier-what-is-wine-cradle/",
   "https://vinepair.com/articles/igp-mediterranee/",
@@ -25,6 +25,7 @@
   "https://wineanorak.com/2026/12/29/vinho-verde-mini-study-five-wines-illustrating-the-diversity-and-potential-of-this-important-portuguese-wine-region/",
   "https://wineanorak.com/2026/12/30/highlights-rolly-gassman-pinot-gris-vendange-tardive-1996-alsace/",
   "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
+  "https://wineanorak.com/2027/01/01/highlights-champagne-jerome-blin-la-pouillotte-2019/",
   "https://www.decanter.com/events/decanter-flavours-spain-and-portugal-2027/",
   "https://www.decanter.com/wine/bordeaux/panel-tasting-results-classic-medoc-grand-cru-classe-2020/",
   "https://www.decanter.com/wine/burgundy/burgundy-2025-preview-what-to-expect-from-this-hopeful-vintage/",
@@ -64,10 +65,59 @@
   "https://www.reversewinesnob.com/bota-box-brightside-sauvignon-blanc-pinot-grigio/",
   "https://www.reversewinesnob.com/campo-viejo-gran-reserva-rioja-review/",
   "https://www.reversewinesnob.com/piper-sonoma-brut-review/",
+  "https://www.reversewinesnob.com/santa-julia-el-burro-malbec-natural/",
   "https://www.reversewinesnob.com/stoller-willamette-valley-pinot-noir/",
   "https://www.reversewinesnob.com/trader-joes-the-originals-cab-sauv/"
  ],
  "items": [
+  {
+   "title": "Santa Julia El Burro Malbec Natural",
+   "vintage": 2024,
+   "url": "https://www.reversewinesnob.com/santa-julia-el-burro-malbec-natural/",
+   "img": "https://www.reversewinesnob.com/wp-content/uploads/2027/01/santa-julia-el-burro-malbec.jpg",
+   "source": "Reverse Wine Snob",
+   "date": "2027-01-02",
+   "price": null,
+   "pick": true,
+   "grapes": [
+    "Malbec"
+   ],
+   "places": [],
+   "types": [
+    "Red"
+   ],
+   "notes": [
+    "Red cherry",
+    "Plum",
+    "Violet",
+    "Crisp"
+   ]
+  },
+  {
+   "title": "Champagne Jérôme Blin La Pouillotte",
+   "vintage": 2019,
+   "url": "https://wineanorak.com/2027/01/01/highlights-champagne-jerome-blin-la-pouillotte-2019/",
+   "img": "https://wineanorak.com/wp-content/uploads/2026/12/jeromeblin2-3-1024x575.jpg",
+   "source": "Wine Anorak",
+   "date": "2027-01-01",
+   "price": null,
+   "pick": true,
+   "grapes": [],
+   "places": [
+    "Champagne",
+    "France"
+   ],
+   "types": [
+    "Sparkling"
+   ],
+   "notes": [
+    "Lemon",
+    "Green apple",
+    "Pear",
+    "Peach",
+    "Crisp"
+   ]
+  },
   {
    "title": "Alheit Cartology",
    "url": "https://wineanorak.com/2026/12/31/alheit-vineyards-one-of-south-africas-very-best-producers/",
@@ -2258,32 +2308,6 @@
     "Tropical fruit",
     "Mineral",
     "Brioche"
-   ]
-  },
-  {
-   "title": "Smith & Sheth Cru Chardonnay Heretaunga",
-   "url": "https://wineanorak.com/2026/12/22/hawkes-bay-chardonnay-12-of-the-best-from-the-2024-vintage-show-why-this-variety-is-becoming-the-star-turn-of-this-important-new-zealand-wine-region/",
-   "source": "Wine Anorak",
-   "date": "2026-12-22",
-   "pick": true,
-   "grapes": [
-    "Chardonnay"
-   ],
-   "places": [
-    "New Zealand"
-   ],
-   "types": [
-    "White"
-   ],
-   "img": "https://wineanorak.com/wp-content/uploads/2026/12/P7211352-2-1024x638.jpg",
-   "vintage": 2024,
-   "price": null,
-   "notes": [
-    "Black pepper",
-    "Lemon",
-    "Grapefruit",
-    "Pear",
-    "Peach"
    ]
   },
   {
